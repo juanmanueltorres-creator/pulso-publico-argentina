@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-11-28T12:53:53.478Z",
-  "sourceCheckedAt": "2026-11-28T12:53:53.478Z",
+  "generatedAt": "2026-11-28T20:52:15.179Z",
+  "sourceCheckedAt": "2026-11-28T20:52:15.179Z",
   "window": {
     "hours": 168
   },
@@ -23,90 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-eebf8de7e04c49dd",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-21T11:37:19-03:00",
-      "latitude": -31.491,
-      "longitude": -69.305,
-      "magnitude": 2.6,
-      "depthKm": 111,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-899dfa509917ca9b",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-21T11:38:36-03:00",
-      "latitude": -27.943,
-      "longitude": -66.479,
-      "magnitude": 3.3,
-      "depthKm": 183,
-      "place": null,
-      "province": "CATAMARCA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-e71aff077fef76c7",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-21T11:52:55-03:00",
-      "latitude": -25.971,
-      "longitude": -66.822,
-      "magnitude": 2.6,
-      "depthKm": 9,
-      "place": null,
-      "province": "CATAMARCA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-d2c159c19d4ab665",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-21T15:04:49-03:00",
-      "latitude": -23.434,
-      "longitude": -66.84,
-      "magnitude": 3.3,
-      "depthKm": 220,
-      "place": null,
-      "province": "JUJUY",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-a11986cda0d627d2",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-21T15:15:49-03:00",
-      "latitude": -25.98,
-      "longitude": -66.972,
-      "magnitude": 2.9,
-      "depthKm": 33,
-      "place": null,
-      "province": "CATAMARCA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-76701d2417be2021",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-21T15:48:47-03:00",
-      "latitude": -26.091,
-      "longitude": -67.046,
-      "magnitude": 2.9,
-      "depthKm": 25,
-      "place": null,
-      "province": "CATAMARCA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-37533fe9c736808a",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-21T16:03:02-03:00",
-      "latitude": -23.04,
-      "longitude": -66.629,
-      "magnitude": 4.6,
-      "depthKm": 237,
-      "place": null,
-      "province": "JUJUY",
-      "intensityText": "II a III -San Miguel de Tucumán"
-    },
     {
       "id": "inpres-eec2f1603f68fa42",
       "kind": "earthquake",
@@ -813,6 +729,18 @@
       "depthKm": 5,
       "place": null,
       "province": "CATAMARCA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-a1a5ead4bc8ec7f5",
+      "kind": "earthquake",
+      "occurredAt": "2026-11-28T15:08:58-03:00",
+      "latitude": -31.793,
+      "longitude": -69.607,
+      "magnitude": 2.7,
+      "depthKm": 134,
+      "place": null,
+      "province": "SAN JUAN",
       "intensityText": null
     }
   ]
