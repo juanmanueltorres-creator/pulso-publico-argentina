@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-11-29T10:14:21.135Z",
-  "sourceCheckedAt": "2026-11-29T10:14:21.135Z",
+  "generatedAt": "2026-11-29T19:10:30.514Z",
+  "sourceCheckedAt": "2026-11-29T19:10:30.514Z",
   "window": {
     "hours": 168
   },
@@ -23,54 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-ae2cdf368905f765",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-22T07:42:35-03:00",
-      "latitude": -27.945,
-      "longitude": -66.726,
-      "magnitude": 3.8,
-      "depthKm": 175,
-      "place": null,
-      "province": "CATAMARCA",
-      "intensityText": "II a III -San Fernando del Valle de Catamarca. II a III -Tinogasta, Catamarca"
-    },
-    {
-      "id": "inpres-afd701b4ee9955a7",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-22T08:38:24-03:00",
-      "latitude": -31.448,
-      "longitude": -66.354,
-      "magnitude": 2.7,
-      "depthKm": 143,
-      "place": null,
-      "province": "LA RIOJA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-22ab3d2b426c2ce8",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-22T10:57:11-03:00",
-      "latitude": -24.21,
-      "longitude": -67.166,
-      "magnitude": 2.8,
-      "depthKm": 187,
-      "place": null,
-      "province": "SALTA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-2c2c0d64ecb678b6",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-22T14:43:01-03:00",
-      "latitude": -31.425,
-      "longitude": -68.424,
-      "magnitude": 2.8,
-      "depthKm": 106,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
     {
       "id": "inpres-3e6d4ba17abb568a",
       "kind": "earthquake",
