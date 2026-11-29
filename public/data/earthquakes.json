@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-11-28T20:52:15.179Z",
-  "sourceCheckedAt": "2026-11-28T20:52:15.179Z",
+  "generatedAt": "2026-11-29T01:58:53.359Z",
+  "sourceCheckedAt": "2026-11-29T01:58:53.359Z",
   "window": {
     "hours": 168
   },
@@ -23,42 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-eec2f1603f68fa42",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-21T18:36:41-03:00",
-      "latitude": -33.118,
-      "longitude": -69.645,
-      "magnitude": 2.7,
-      "depthKm": 121,
-      "place": null,
-      "province": "MENDOZA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-b96da2680399b1e2",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-21T18:54:18-03:00",
-      "latitude": -31.243,
-      "longitude": -68.597,
-      "magnitude": 2.7,
-      "depthKm": 106,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-f6afb2e24c436796",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-21T20:24:25-03:00",
-      "latitude": -24.343,
-      "longitude": -67.317,
-      "magnitude": 2.7,
-      "depthKm": 180,
-      "place": null,
-      "province": "SALTA",
-      "intensityText": null
-    },
     {
       "id": "inpres-acd7bd276596e5a6",
       "kind": "earthquake",
@@ -742,6 +706,30 @@
       "place": null,
       "province": "SAN JUAN",
       "intensityText": null
+    },
+    {
+      "id": "inpres-47c12d9731a55cb6",
+      "kind": "earthquake",
+      "occurredAt": "2026-11-28T20:54:04-03:00",
+      "latitude": -31.349,
+      "longitude": -70.384,
+      "magnitude": 3,
+      "depthKm": 104,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-cf7d66db49f59540",
+      "kind": "earthquake",
+      "occurredAt": "2026-11-28T21:27:25-03:00",
+      "latitude": -31.527,
+      "longitude": -67.131,
+      "magnitude": 4.1,
+      "depthKm": 115,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": "II a III -Chepes, La Rioja. II a III -Ulapes, La Rioja"
     }
   ]
 }
