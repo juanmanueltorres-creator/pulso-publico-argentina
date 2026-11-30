@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-11-29T19:10:30.514Z",
-  "sourceCheckedAt": "2026-11-29T19:10:30.514Z",
+  "generatedAt": "2026-11-30T01:54:05.647Z",
+  "sourceCheckedAt": "2026-11-30T01:54:05.647Z",
   "window": {
     "hours": 168
   },
@@ -23,18 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-3e6d4ba17abb568a",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-22T20:37:38-03:00",
-      "latitude": -34.973,
-      "longitude": -66,
-      "magnitude": 3.6,
-      "depthKm": 20,
-      "place": null,
-      "province": "SAN LUIS",
-      "intensityText": "II a III -Unión, San Luis. II a III -Buena Esperanza, San Luis"
-    },
     {
       "id": "inpres-db539d38c2842ed9",
       "kind": "earthquake",
@@ -658,6 +646,30 @@
       "place": null,
       "province": "SAN JUAN",
       "intensityText": "II a III -Chepes, La Rioja. II a III -Ulapes, La Rioja"
+    },
+    {
+      "id": "inpres-1f1d776c8b6bb618",
+      "kind": "earthquake",
+      "occurredAt": "2026-11-29T14:03:04-03:00",
+      "latitude": -31.39,
+      "longitude": -69.161,
+      "magnitude": 2.6,
+      "depthKm": 116,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-51a17efc1369434e",
+      "kind": "earthquake",
+      "occurredAt": "2026-11-29T17:39:06-03:00",
+      "latitude": -31.284,
+      "longitude": -68.398,
+      "magnitude": 2.8,
+      "depthKm": 108,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
     }
   ]
 }
