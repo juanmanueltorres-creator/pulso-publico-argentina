@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-01T02:52:17.575Z",
+  "generatedAt": "2026-12-01T21:52:01.234Z",
   "signals": [
     {
       "schemaVersion": "1.0",
@@ -64,14 +64,14 @@
       "id": "inpi-patents",
       "category": "innovation",
       "title": "Solicitudes de patentes de invención ingresadas",
-      "value": 374,
+      "value": 338,
       "unit": "solicitudes",
-      "periodLabel": "Octubre 2026 · último mes completo",
+      "periodLabel": "Noviembre 2026 · último mes completo",
       "status": "updated",
       "availability": "available",
-      "observedAt": "2026-10-01T00:00:00.000Z",
+      "observedAt": "2026-11-01T00:00:00.000Z",
       "publishedAt": null,
-      "fetchedAt": "2026-11-30T14:16:03.344Z",
+      "fetchedAt": "2026-12-01T21:52:01.234Z",
       "source": {
         "name": "INPI Argentina",
         "url": "https://datos.inpi.gob.ar/Home/Ingresos_Patentes",
