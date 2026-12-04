@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-03T18:03:10.529Z",
-  "sourceCheckedAt": "2026-12-03T18:03:10.529Z",
+  "generatedAt": "2026-12-04T09:37:05.281Z",
+  "sourceCheckedAt": "2026-12-04T09:37:05.281Z",
   "window": {
     "hours": 168
   },
@@ -23,42 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-d748bd200c36adc0",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-26T19:36:48-03:00",
-      "latitude": -33.083,
-      "longitude": -68.173,
-      "magnitude": 2.6,
-      "depthKm": 159,
-      "place": null,
-      "province": "MENDOZA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-6d950670e50c9b9a",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-26T20:47:43-03:00",
-      "latitude": -24.163,
-      "longitude": -67.075,
-      "magnitude": 3.2,
-      "depthKm": 203,
-      "place": null,
-      "province": "SALTA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-ab3f132f65749f6b",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-27T00:56:22-03:00",
-      "latitude": -27.423,
-      "longitude": -66.199,
-      "magnitude": 2.6,
-      "depthKm": 10,
-      "place": null,
-      "province": "CATAMARCA",
-      "intensityText": null
-    },
     {
       "id": "inpres-452ac8f1113956a3",
       "kind": "earthquake",
@@ -657,6 +621,42 @@
       "depthKm": 7,
       "place": null,
       "province": "NEUQUEN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-ef733b1c138bc862",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-03T16:24:54-03:00",
+      "latitude": -31.738,
+      "longitude": -66.938,
+      "magnitude": 2.9,
+      "depthKm": 121,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-3b1fde97f1e54b3d",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-03T17:49:56-03:00",
+      "latitude": -30.191,
+      "longitude": -67.368,
+      "magnitude": 2.8,
+      "depthKm": 20,
+      "place": null,
+      "province": "LA RIOJA",
+      "intensityText": "II a III -Aimogasta, La Rioja"
+    },
+    {
+      "id": "inpres-7d400ffc93660112",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-04T06:09:51-03:00",
+      "latitude": -32.201,
+      "longitude": -68.581,
+      "magnitude": 2.8,
+      "depthKm": 113,
+      "place": null,
+      "province": "SAN JUAN",
       "intensityText": null
     }
   ]
