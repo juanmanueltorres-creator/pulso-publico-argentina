@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T20:24:00.175Z",
+  "generatedAt": "2026-12-05T20:47:00.677Z",
   "signals": [
     {
       "schemaVersion": "1.0",
@@ -35,14 +35,14 @@
       "id": "openalex-argentina-works",
       "category": "science",
       "title": "Producción científica indexada",
-      "value": 36196,
+      "value": 36464,
       "unit": "works",
       "periodLabel": "2026 · afiliación institucional argentina",
       "status": "updated",
       "availability": "available",
-      "observedAt": "2026-12-05T08:13:07.187Z",
+      "observedAt": "2026-12-05T20:47:00.677Z",
       "publishedAt": null,
-      "fetchedAt": "2026-12-05T08:13:07.187Z",
+      "fetchedAt": "2026-12-05T20:47:00.677Z",
       "source": {
         "name": "OpenAlex",
         "url": "https://api.openalex.org/works?filter=institutions.country_code:AR,publication_year:2026",
