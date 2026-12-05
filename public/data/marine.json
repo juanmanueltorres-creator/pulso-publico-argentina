@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "sourceCheckedAt": "2026-12-05T12:36:59.583Z",
+  "sourceCheckedAt": "2026-12-05T22:28:14.760Z",
   "source": {
     "provider": "Open-Meteo",
     "dataset": "Marine Weather API · selección automática de modelos oceánicos",
@@ -26,14 +26,14 @@
         "latitude": -38.125,
         "longitude": -56.541656
       },
-      "validAt": "2026-12-05T12:30:00.000Z",
+      "validAt": "2026-12-05T22:15:00.000Z",
       "values": {
-        "waveHeightM": 1.62,
-        "waveDirectionDeg": 165,
-        "wavePeriodS": 9.15,
-        "currentVelocityKmh": 1.2,
-        "currentDirectionDeg": 51,
-        "seaSurfaceTemperatureC": 14.8
+        "waveHeightM": 1.56,
+        "waveDirectionDeg": 156,
+        "wavePeriodS": 10.05,
+        "currentVelocityKmh": 0.8,
+        "currentDirectionDeg": 63,
+        "seaSurfaceTemperatureC": 15.7
       }
     },
     {
@@ -48,14 +48,14 @@
         "latitude": -39.458336,
         "longitude": -61.20833
       },
-      "validAt": "2026-12-05T12:30:00.000Z",
+      "validAt": "2026-12-05T22:15:00.000Z",
       "values": {
-        "waveHeightM": 0.94,
-        "waveDirectionDeg": 148,
-        "wavePeriodS": 7.35,
-        "currentVelocityKmh": 0.8,
-        "currentDirectionDeg": 315,
-        "seaSurfaceTemperatureC": 18.1
+        "waveHeightM": 0.92,
+        "waveDirectionDeg": 138,
+        "wavePeriodS": 8.55,
+        "currentVelocityKmh": 1.1,
+        "currentDirectionDeg": 189,
+        "seaSurfaceTemperatureC": 19.3
       }
     },
     {
@@ -70,14 +70,14 @@
         "latitude": -43.291668,
         "longitude": -63.291656
       },
-      "validAt": "2026-12-05T12:30:00.000Z",
+      "validAt": "2026-12-05T22:15:00.000Z",
       "values": {
-        "waveHeightM": 1.3,
-        "waveDirectionDeg": 123,
-        "wavePeriodS": 7.1,
-        "currentVelocityKmh": 2.3,
-        "currentDirectionDeg": 209,
-        "seaSurfaceTemperatureC": 14.4
+        "waveHeightM": 1.6,
+        "waveDirectionDeg": 74,
+        "wavePeriodS": 6.7,
+        "currentVelocityKmh": 1.1,
+        "currentDirectionDeg": 72,
+        "seaSurfaceTemperatureC": 14.7
       }
     },
     {
@@ -92,14 +92,14 @@
         "latitude": -46.125,
         "longitude": -65.70833
       },
-      "validAt": "2026-12-05T12:30:00.000Z",
+      "validAt": "2026-12-05T22:15:00.000Z",
       "values": {
-        "waveHeightM": 1.02,
-        "waveDirectionDeg": 107,
-        "wavePeriodS": 7.2,
-        "currentVelocityKmh": 0.9,
-        "currentDirectionDeg": 349,
-        "seaSurfaceTemperatureC": 14.3
+        "waveHeightM": 1.14,
+        "waveDirectionDeg": 86,
+        "wavePeriodS": 6.85,
+        "currentVelocityKmh": 2.5,
+        "currentDirectionDeg": 176,
+        "seaSurfaceTemperatureC": 14.8
       }
     },
     {
@@ -114,14 +114,14 @@
         "latitude": -50.791668,
         "longitude": -67.20833
       },
-      "validAt": "2026-12-05T12:30:00.000Z",
+      "validAt": "2026-12-05T22:15:00.000Z",
       "values": {
-        "waveHeightM": 0.82,
-        "waveDirectionDeg": 152,
-        "wavePeriodS": 6.8,
-        "currentVelocityKmh": 1.9,
-        "currentDirectionDeg": 68,
-        "seaSurfaceTemperatureC": 10
+        "waveHeightM": 0.78,
+        "waveDirectionDeg": 110,
+        "wavePeriodS": 7.2,
+        "currentVelocityKmh": 0.7,
+        "currentDirectionDeg": 346,
+        "seaSurfaceTemperatureC": 11.3
       }
     },
     {
@@ -136,14 +136,14 @@
         "latitude": -54.125,
         "longitude": -63.791656
       },
-      "validAt": "2026-12-05T12:30:00.000Z",
+      "validAt": "2026-12-05T22:15:00.000Z",
       "values": {
-        "waveHeightM": 1.64,
-        "waveDirectionDeg": 228,
-        "wavePeriodS": 6.4,
-        "currentVelocityKmh": 3,
-        "currentDirectionDeg": 123,
-        "seaSurfaceTemperatureC": 7.5
+        "waveHeightM": 2,
+        "waveDirectionDeg": 283,
+        "wavePeriodS": 6.1,
+        "currentVelocityKmh": 1.5,
+        "currentDirectionDeg": 173,
+        "seaSurfaceTemperatureC": 7.6
       }
     }
   ]
