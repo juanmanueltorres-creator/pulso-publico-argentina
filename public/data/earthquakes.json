@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-04T18:58:52.921Z",
-  "sourceCheckedAt": "2026-12-04T18:58:52.921Z",
+  "generatedAt": "2026-12-05T01:44:14.814Z",
+  "sourceCheckedAt": "2026-12-05T01:44:14.814Z",
   "window": {
     "hours": 168
   },
@@ -23,18 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-fcc9711366cbd76d",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-27T18:33:43-03:00",
-      "latitude": -32.693,
-      "longitude": -69.618,
-      "magnitude": 2.7,
-      "depthKm": 125,
-      "place": null,
-      "province": "MENDOZA",
-      "intensityText": null
-    },
     {
       "id": "inpres-e1a42dce5f74948d",
       "kind": "earthquake",
@@ -765,6 +753,30 @@
       "depthKm": 20,
       "place": null,
       "province": "CATAMARCA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-e9372ff28ae9e211",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-04T16:05:35-03:00",
+      "latitude": -32.988,
+      "longitude": -67.911,
+      "magnitude": 3,
+      "depthKm": 7,
+      "place": null,
+      "province": "MENDOZA",
+      "intensityText": "II a III -Ciudad de Mendoza"
+    },
+    {
+      "id": "inpres-0f8f8959708946a8",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-04T16:41:46-03:00",
+      "latitude": -31.814,
+      "longitude": -69.596,
+      "magnitude": 2.7,
+      "depthKm": 128,
+      "place": null,
+      "province": "SAN JUAN",
       "intensityText": null
     }
   ]
