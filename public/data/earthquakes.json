@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-05T19:12:25.500Z",
-  "sourceCheckedAt": "2026-12-05T19:12:25.500Z",
+  "generatedAt": "2026-12-06T01:38:14.368Z",
+  "sourceCheckedAt": "2026-12-06T01:38:14.368Z",
   "window": {
     "hours": 168
   },
@@ -23,30 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-47c12d9731a55cb6",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-28T20:54:04-03:00",
-      "latitude": -31.349,
-      "longitude": -70.384,
-      "magnitude": 3,
-      "depthKm": 104,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-cf7d66db49f59540",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-28T21:27:25-03:00",
-      "latitude": -31.527,
-      "longitude": -67.131,
-      "magnitude": 4.1,
-      "depthKm": 115,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": "II a III -Chepes, La Rioja. II a III -Ulapes, La Rioja"
-    },
     {
       "id": "inpres-469c04d1b91e854c",
       "kind": "earthquake",
@@ -789,6 +765,18 @@
       "depthKm": 181,
       "place": null,
       "province": "CATAMARCA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-3df9165a829113df",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-05T19:16:06-03:00",
+      "latitude": -31.581,
+      "longitude": -68.756,
+      "magnitude": 3.4,
+      "depthKm": 106,
+      "place": null,
+      "province": "SAN JUAN",
       "intensityText": null
     }
   ]
