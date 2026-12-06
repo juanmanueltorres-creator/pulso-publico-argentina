@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "thermal-hotspot",
-  "generatedAt": "2026-12-06T09:21:40.734Z",
-  "sourceCheckedAt": "2026-12-06T09:21:40.734Z",
+  "generatedAt": "2026-12-06T18:07:24.811Z",
+  "sourceCheckedAt": "2026-12-06T18:07:24.811Z",
   "window": {
     "hours": 24
   },
@@ -27,39 +27,6 @@
     "Fechas y horas NASA FIRMS se interpretan en UTC según su especificación."
   ],
   "events": [
-    {
-      "id": "nasa-firms-381c823eb132b064",
-      "kind": "thermal-hotspot",
-      "occurredAt": "2026-12-05T16:45:00.000Z",
-      "latitude": -28.58723,
-      "longitude": -56.74262,
-      "confidence": "nominal",
-      "frpMw": 4.59,
-      "sensor": "VIIRS",
-      "satellite": "NOAA20"
-    },
-    {
-      "id": "nasa-firms-a7277722fbd4585f",
-      "kind": "thermal-hotspot",
-      "occurredAt": "2026-12-05T16:45:00.000Z",
-      "latitude": -28.35885,
-      "longitude": -57.22014,
-      "confidence": "nominal",
-      "frpMw": 0.59,
-      "sensor": "VIIRS",
-      "satellite": "NOAA20"
-    },
-    {
-      "id": "nasa-firms-cd325a35f128a577",
-      "kind": "thermal-hotspot",
-      "occurredAt": "2026-12-05T16:45:00.000Z",
-      "latitude": -28.58523,
-      "longitude": -56.74147,
-      "confidence": "nominal",
-      "frpMw": 3.73,
-      "sensor": "VIIRS",
-      "satellite": "NOAA20"
-    },
     {
       "id": "nasa-firms-03bcd3a3c9295d4d",
       "kind": "thermal-hotspot",
