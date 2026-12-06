@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-06T01:38:14.368Z",
-  "sourceCheckedAt": "2026-12-06T01:38:14.368Z",
+  "generatedAt": "2026-12-06T10:14:32.675Z",
+  "sourceCheckedAt": "2026-12-06T10:14:32.675Z",
   "window": {
     "hours": 168
   },
@@ -23,18 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-469c04d1b91e854c",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-29T02:14:38-03:00",
-      "latitude": -31.204,
-      "longitude": -69.174,
-      "magnitude": 2.5,
-      "depthKm": 114,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
     {
       "id": "inpres-1f1d776c8b6bb618",
       "kind": "earthquake",
@@ -777,6 +765,18 @@
       "depthKm": 106,
       "place": null,
       "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-649f00d4b22b6e8a",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-06T06:55:42-03:00",
+      "latitude": -24.41,
+      "longitude": -67.27,
+      "magnitude": 3,
+      "depthKm": 187,
+      "place": null,
+      "province": "SALTA",
       "intensityText": null
     }
   ]
