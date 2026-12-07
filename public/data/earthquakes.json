@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-06T19:14:02.484Z",
-  "sourceCheckedAt": "2026-12-06T19:14:02.484Z",
+  "generatedAt": "2026-12-07T01:50:41.241Z",
+  "sourceCheckedAt": "2026-12-07T01:50:41.241Z",
   "window": {
     "hours": 168
   },
@@ -23,18 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-51a17efc1369434e",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-29T17:39:06-03:00",
-      "latitude": -31.284,
-      "longitude": -68.398,
-      "magnitude": 2.8,
-      "depthKm": 108,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
     {
       "id": "inpres-47cccbf74933e849",
       "kind": "earthquake",
