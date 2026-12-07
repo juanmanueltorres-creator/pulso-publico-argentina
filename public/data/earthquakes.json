@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-07T01:50:41.241Z",
-  "sourceCheckedAt": "2026-12-07T01:50:41.241Z",
+  "generatedAt": "2026-12-07T11:26:00.973Z",
+  "sourceCheckedAt": "2026-12-07T11:26:00.973Z",
   "window": {
     "hours": 168
   },
@@ -23,90 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-47cccbf74933e849",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-30T00:14:29-03:00",
-      "latitude": -32.885,
-      "longitude": -68.867,
-      "magnitude": 2.5,
-      "depthKm": 27,
-      "place": null,
-      "province": "MENDOZA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-ba68a8129370a68a",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-30T01:39:13-03:00",
-      "latitude": -31.271,
-      "longitude": -68.721,
-      "magnitude": 2.8,
-      "depthKm": 113,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-cb596899c24a8100",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-30T02:01:03-03:00",
-      "latitude": -27.627,
-      "longitude": -67.712,
-      "magnitude": 2.6,
-      "depthKm": 14,
-      "place": null,
-      "province": "CATAMARCA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-16678a58d921009e",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-30T02:50:55-03:00",
-      "latitude": -31.2,
-      "longitude": -68.427,
-      "magnitude": 3.1,
-      "depthKm": 110,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-07a69073b2464ee0",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-30T04:27:39-03:00",
-      "latitude": -31.855,
-      "longitude": -67.824,
-      "magnitude": 2.8,
-      "depthKm": 14,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-f2f790da01cfe4fa",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-30T05:38:36-03:00",
-      "latitude": -31.765,
-      "longitude": -69.846,
-      "magnitude": 2.8,
-      "depthKm": 136,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-d01e8ed913b93311",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-30T07:21:58-03:00",
-      "latitude": -26.032,
-      "longitude": -65.625,
-      "magnitude": 3,
-      "depthKm": 16,
-      "place": null,
-      "province": "SALTA",
-      "intensityText": "II a III -El Jardin, Salta. II a III -El Tala, Salta"
-    },
     {
       "id": "inpres-b6f0d12ab3e378a1",
       "kind": "earthquake",
@@ -753,6 +669,42 @@
       "depthKm": 188,
       "place": null,
       "province": "SALTA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-5f7471c81f6cf429",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-07T00:33:08-03:00",
+      "latitude": -28.97,
+      "longitude": -69.68,
+      "magnitude": 2.5,
+      "depthKm": 128,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-339ec614f2856f22",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-07T01:49:23-03:00",
+      "latitude": -24.11,
+      "longitude": -67.1,
+      "magnitude": 2.8,
+      "depthKm": 184,
+      "place": null,
+      "province": "SALTA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-a5c851c3d3552140",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-07T05:45:40-03:00",
+      "latitude": -31.48,
+      "longitude": -68.57,
+      "magnitude": 2.5,
+      "depthKm": 98,
+      "place": null,
+      "province": "SAN JUAN",
       "intensityText": null
     }
   ]
