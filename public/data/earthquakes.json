@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-07T11:26:00.973Z",
-  "sourceCheckedAt": "2026-12-07T11:26:00.973Z",
+  "generatedAt": "2026-12-08T01:52:01.252Z",
+  "sourceCheckedAt": "2026-12-08T01:52:01.252Z",
   "window": {
     "hours": 168
   },
@@ -23,78 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-b6f0d12ab3e378a1",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-30T10:42:11-03:00",
-      "latitude": -28.391,
-      "longitude": -67.429,
-      "magnitude": 2.6,
-      "depthKm": 135,
-      "place": null,
-      "province": "LA RIOJA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-95e7cd098902cfd3",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-30T12:16:40-03:00",
-      "latitude": -41.937,
-      "longitude": -71.45,
-      "magnitude": 4.2,
-      "depthKm": 218,
-      "place": null,
-      "province": "RIO NEGRO",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-af494102690a6866",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-30T13:48:00-03:00",
-      "latitude": -31.72,
-      "longitude": -69.672,
-      "magnitude": 3,
-      "depthKm": 130,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-30bbaabbcb64afaa",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-30T15:21:00-03:00",
-      "latitude": -25.864,
-      "longitude": -66.686,
-      "magnitude": 2.7,
-      "depthKm": 12,
-      "place": null,
-      "province": "SALTA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-248c0aceecd839ac",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-30T15:48:36-03:00",
-      "latitude": -23.784,
-      "longitude": -67.025,
-      "magnitude": 3.1,
-      "depthKm": 200,
-      "place": null,
-      "province": "JUJUY",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-b7625ee12f0f103f",
-      "kind": "earthquake",
-      "occurredAt": "2026-11-30T22:22:05-03:00",
-      "latitude": -31.464,
-      "longitude": -68.587,
-      "magnitude": 3.1,
-      "depthKm": 107,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
     {
       "id": "inpres-fc50967cc0398c27",
       "kind": "earthquake",
@@ -672,40 +600,112 @@
       "intensityText": null
     },
     {
-      "id": "inpres-5f7471c81f6cf429",
+      "id": "inpres-4876489310e58224",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-06T22:29:12-03:00",
+      "latitude": -23.512,
+      "longitude": -66.763,
+      "magnitude": 3.3,
+      "depthKm": 228,
+      "place": null,
+      "province": "JUJUY",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-66492d3bdbe9fa31",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-06T23:11:15-03:00",
+      "latitude": -29.646,
+      "longitude": -67.634,
+      "magnitude": 2.6,
+      "depthKm": 108,
+      "place": null,
+      "province": "LA RIOJA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-36e3ec076e2f264e",
       "kind": "earthquake",
       "occurredAt": "2026-12-07T00:33:08-03:00",
-      "latitude": -28.97,
-      "longitude": -69.68,
+      "latitude": -29.05,
+      "longitude": -69.657,
       "magnitude": 2.5,
-      "depthKm": 128,
+      "depthKm": 122,
       "place": null,
       "province": "SAN JUAN",
       "intensityText": null
     },
     {
-      "id": "inpres-339ec614f2856f22",
+      "id": "inpres-05a8f277c0ad32dd",
       "kind": "earthquake",
-      "occurredAt": "2026-12-07T01:49:23-03:00",
-      "latitude": -24.11,
-      "longitude": -67.1,
-      "magnitude": 2.8,
-      "depthKm": 184,
+      "occurredAt": "2026-12-07T01:26:27-03:00",
+      "latitude": -29.246,
+      "longitude": -66.916,
+      "magnitude": 3.5,
+      "depthKm": 23,
+      "place": null,
+      "province": "LA RIOJA",
+      "intensityText": "III -Ciudad de La Rioja. III -Los Colorados, La Rioja. III -Villa Sanagasta, La Rioja. II a III -Chilecito, LA Rioja. II a III -Famatina, La Rioja. II a III -Carrizal, La Rioja. II a III -Anjullon, La Rioja. II a III -San Pedro, La Rioja. II a III -Arauco, LA Rioja"
+    },
+    {
+      "id": "inpres-4d86bf5224bbf694",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-07T01:49:22-03:00",
+      "latitude": -24.061,
+      "longitude": -67.09,
+      "magnitude": 3.1,
+      "depthKm": 189,
       "place": null,
       "province": "SALTA",
       "intensityText": null
     },
     {
-      "id": "inpres-a5c851c3d3552140",
+      "id": "inpres-552961c31ac918ae",
       "kind": "earthquake",
-      "occurredAt": "2026-12-07T05:45:40-03:00",
-      "latitude": -31.48,
-      "longitude": -68.57,
-      "magnitude": 2.5,
-      "depthKm": 98,
+      "occurredAt": "2026-12-07T05:45:38-03:00",
+      "latitude": -31.524,
+      "longitude": -68.577,
+      "magnitude": 2.8,
+      "depthKm": 106,
       "place": null,
       "province": "SAN JUAN",
       "intensityText": null
+    },
+    {
+      "id": "inpres-12c224f8cdc8fb7b",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-07T12:36:58-03:00",
+      "latitude": -31.956,
+      "longitude": -69.251,
+      "magnitude": 2.6,
+      "depthKm": 108,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-92c2cd71db1debdf",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-07T15:42:20-03:00",
+      "latitude": -31.449,
+      "longitude": -68.592,
+      "magnitude": 2.5,
+      "depthKm": 106,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-cc7be0a55b8b212c",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-07T18:43:05-03:00",
+      "latitude": -28.46,
+      "longitude": -65.664,
+      "magnitude": 2.8,
+      "depthKm": 15,
+      "place": null,
+      "province": "CATAMARCA",
+      "intensityText": "III -Ciudad de San Fernando del Valle de Catamarca. II a III -Poman, Catamarca"
     }
   ]
 }
