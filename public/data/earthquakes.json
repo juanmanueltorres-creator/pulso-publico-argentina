@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-09T00:03:34.918Z",
-  "sourceCheckedAt": "2026-12-09T00:03:34.918Z",
+  "generatedAt": "2026-12-09T11:08:42.499Z",
+  "sourceCheckedAt": "2026-12-09T11:08:42.499Z",
   "window": {
     "hours": 168
   },
@@ -23,30 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-97525b8158c62d54",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-02T01:37:25-03:00",
-      "latitude": -31.712,
-      "longitude": -69.618,
-      "magnitude": 3.1,
-      "depthKm": 125,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-7b4da872029b5851",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-02T04:07:54-03:00",
-      "latitude": -29.573,
-      "longitude": -67.497,
-      "magnitude": 2.7,
-      "depthKm": 110,
-      "place": null,
-      "province": "LA RIOJA",
-      "intensityText": null
-    },
     {
       "id": "inpres-3e37c00ca46e9246",
       "kind": "earthquake",
@@ -648,15 +624,39 @@
       "intensityText": null
     },
     {
-      "id": "inpres-13ddbf7b1f0e5d1b",
+      "id": "inpres-192863ada87ca46b",
       "kind": "earthquake",
-      "occurredAt": "2026-12-08T20:12:03-03:00",
-      "latitude": -31.77,
-      "longitude": -70.33,
-      "magnitude": 3.1,
-      "depthKm": 83,
+      "occurredAt": "2026-12-08T21:40:40-03:00",
+      "latitude": -28.672,
+      "longitude": -69.546,
+      "magnitude": 2.5,
+      "depthKm": 121,
       "place": null,
       "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-d1f3d18714f98fd8",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-08T23:15:35-03:00",
+      "latitude": -31.263,
+      "longitude": -68.37,
+      "magnitude": 2.8,
+      "depthKm": 105,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-04d6f5994fa883fe",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-09T02:10:02-03:00",
+      "latitude": -23.061,
+      "longitude": -66.517,
+      "magnitude": 3.8,
+      "depthKm": 234,
+      "place": null,
+      "province": "JUJUY",
       "intensityText": null
     }
   ]
