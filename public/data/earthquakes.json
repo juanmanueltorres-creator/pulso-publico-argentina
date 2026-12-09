@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-08T13:05:51.250Z",
-  "sourceCheckedAt": "2026-12-08T13:05:51.250Z",
+  "generatedAt": "2026-12-09T00:03:34.918Z",
+  "sourceCheckedAt": "2026-12-09T00:03:34.918Z",
   "window": {
     "hours": 168
   },
@@ -23,66 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-6370d9fa812d0613",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-01T11:30:59-03:00",
-      "latitude": -31.408,
-      "longitude": -69.743,
-      "magnitude": 2.8,
-      "depthKm": 119,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-ae6ef0fd9800b8ae",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-01T12:54:02-03:00",
-      "latitude": -31.204,
-      "longitude": -68.32,
-      "magnitude": 2.8,
-      "depthKm": 101,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-00463ecd3767073e",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-01T18:08:14-03:00",
-      "latitude": -31.526,
-      "longitude": -68.632,
-      "magnitude": 2.8,
-      "depthKm": 105,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-4db5235229abb2cb",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-01T19:11:14-03:00",
-      "latitude": -33.564,
-      "longitude": -65.145,
-      "magnitude": 2.5,
-      "depthKm": 4,
-      "place": null,
-      "province": "SAN LUIS",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-200f50de46bbb0c1",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-01T21:00:55-03:00",
-      "latitude": -31.466,
-      "longitude": -70.055,
-      "magnitude": 3.3,
-      "depthKm": 113,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
     {
       "id": "inpres-97525b8158c62d54",
       "kind": "earthquake",
@@ -658,6 +598,66 @@
       "place": null,
       "province": "CATAMARCA",
       "intensityText": "III -Ciudad de San Fernando del Valle de Catamarca. II a III -Poman, Catamarca"
+    },
+    {
+      "id": "inpres-30be5b6c17b39ab6",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-08T10:52:29-03:00",
+      "latitude": -23.832,
+      "longitude": -67.023,
+      "magnitude": 3.2,
+      "depthKm": 261,
+      "place": null,
+      "province": "JUJUY",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-e199619d9b67d4b5",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-08T14:06:52-03:00",
+      "latitude": -24.357,
+      "longitude": -67.299,
+      "magnitude": 3.1,
+      "depthKm": 119,
+      "place": null,
+      "province": "SALTA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-40039ff48628822e",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-08T15:14:32-03:00",
+      "latitude": -28.575,
+      "longitude": -67.573,
+      "magnitude": 2.9,
+      "depthKm": 130,
+      "place": null,
+      "province": "LA RIOJA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-2adbdaf086709356",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-08T19:07:09-03:00",
+      "latitude": -31.824,
+      "longitude": -69.154,
+      "magnitude": 2.8,
+      "depthKm": 109,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-13ddbf7b1f0e5d1b",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-08T20:12:03-03:00",
+      "latitude": -31.77,
+      "longitude": -70.33,
+      "magnitude": 3.1,
+      "depthKm": 83,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
     }
   ]
 }
