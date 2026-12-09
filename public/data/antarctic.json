@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "sourceCheckedAt": "2026-12-08T05:29:12.965Z",
+  "sourceCheckedAt": "2026-12-09T02:10:57.469Z",
   "source": {
     "provider": "Open-Meteo",
     "dataset": "ECMWF IFS 0.25° · pronóstico meteorológico global",
@@ -30,12 +30,12 @@
         "latitude": -60.75,
         "longitude": -44.75
       },
-      "validAt": "2026-12-08T05:15:00.000Z",
+      "validAt": "2026-12-09T02:00:00.000Z",
       "values": {
         "temperatureC": -2.9,
-        "windSpeedKmh": 31.2,
-        "windDirectionDeg": 206,
-        "cloudCoverPct": 100
+        "windSpeedKmh": 20.3,
+        "windDirectionDeg": 247,
+        "cloudCoverPct": 95
       }
     },
     {
@@ -50,11 +50,11 @@
         "latitude": -62.25,
         "longitude": -58.75
       },
-      "validAt": "2026-12-08T05:15:00.000Z",
+      "validAt": "2026-12-09T02:00:00.000Z",
       "values": {
-        "temperatureC": -0.7,
-        "windSpeedKmh": 28.4,
-        "windDirectionDeg": 258,
+        "temperatureC": 0,
+        "windSpeedKmh": 12,
+        "windDirectionDeg": 229,
         "cloudCoverPct": 100
       }
     },
@@ -70,12 +70,12 @@
         "latitude": -63.5,
         "longitude": -57
       },
-      "validAt": "2026-12-08T05:15:00.000Z",
+      "validAt": "2026-12-09T02:00:00.000Z",
       "values": {
-        "temperatureC": -5.9,
-        "windSpeedKmh": 3.3,
-        "windDirectionDeg": 264,
-        "cloudCoverPct": 76
+        "temperatureC": -3.6,
+        "windSpeedKmh": 7,
+        "windDirectionDeg": 12,
+        "cloudCoverPct": 2
       }
     },
     {
@@ -90,12 +90,12 @@
         "latitude": -64.25,
         "longitude": -56.75
       },
-      "validAt": "2026-12-08T05:15:00.000Z",
+      "validAt": "2026-12-09T02:00:00.000Z",
       "values": {
-        "temperatureC": -2.7,
-        "windSpeedKmh": 17.4,
-        "windDirectionDeg": 30,
-        "cloudCoverPct": 0
+        "temperatureC": -3.1,
+        "windSpeedKmh": 17.9,
+        "windDirectionDeg": 10,
+        "cloudCoverPct": 12
       }
     },
     {
@@ -110,12 +110,12 @@
         "latitude": -68,
         "longitude": -67
       },
-      "validAt": "2026-12-08T05:15:00.000Z",
+      "validAt": "2026-12-09T02:00:00.000Z",
       "values": {
         "temperatureC": -2.8,
-        "windSpeedKmh": 1.5,
-        "windDirectionDeg": 76,
-        "cloudCoverPct": 99
+        "windSpeedKmh": 4.6,
+        "windDirectionDeg": 39,
+        "cloudCoverPct": 100
       }
     },
     {
@@ -130,12 +130,12 @@
         "latitude": -78,
         "longitude": -34.75
       },
-      "validAt": "2026-12-08T05:15:00.000Z",
+      "validAt": "2026-12-09T02:00:00.000Z",
       "values": {
-        "temperatureC": -8.9,
-        "windSpeedKmh": 11.4,
-        "windDirectionDeg": 79,
-        "cloudCoverPct": 63
+        "temperatureC": -7,
+        "windSpeedKmh": 15.7,
+        "windDirectionDeg": 16,
+        "cloudCoverPct": 100
       }
     }
   ]
