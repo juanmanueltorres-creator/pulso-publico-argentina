@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "sourceCheckedAt": "2026-12-10T18:55:46.181Z",
+  "sourceCheckedAt": "2026-12-11T20:06:42.074Z",
   "source": {
     "provider": "Open-Meteo",
     "dataset": "Marine Weather API · selección automática de modelos oceánicos",
@@ -26,14 +26,14 @@
         "latitude": -38.125,
         "longitude": -56.541656
       },
-      "validAt": "2026-12-10T18:45:00.000Z",
+      "validAt": "2026-12-11T20:00:00.000Z",
       "values": {
-        "waveHeightM": 2.9,
-        "waveDirectionDeg": 115,
-        "wavePeriodS": 7.4,
-        "currentVelocityKmh": 1.3,
-        "currentDirectionDeg": 304,
-        "seaSurfaceTemperatureC": 16.1
+        "waveHeightM": 1.56,
+        "waveDirectionDeg": 111,
+        "wavePeriodS": 8.2,
+        "currentVelocityKmh": 1.2,
+        "currentDirectionDeg": 243,
+        "seaSurfaceTemperatureC": 16.7
       }
     },
     {
@@ -48,14 +48,14 @@
         "latitude": -39.458336,
         "longitude": -61.20833
       },
-      "validAt": "2026-12-10T18:45:00.000Z",
+      "validAt": "2026-12-11T20:00:00.000Z",
       "values": {
-        "waveHeightM": 0.82,
-        "waveDirectionDeg": 130,
-        "wavePeriodS": 5.45,
-        "currentVelocityKmh": 1.5,
-        "currentDirectionDeg": 324,
-        "seaSurfaceTemperatureC": 19.2
+        "waveHeightM": 1.2,
+        "waveDirectionDeg": 92,
+        "wavePeriodS": 6.35,
+        "currentVelocityKmh": 1.4,
+        "currentDirectionDeg": 293,
+        "seaSurfaceTemperatureC": 19.6
       }
     },
     {
@@ -70,14 +70,14 @@
         "latitude": -43.291668,
         "longitude": -63.291656
       },
-      "validAt": "2026-12-10T18:45:00.000Z",
+      "validAt": "2026-12-11T20:00:00.000Z",
       "values": {
-        "waveHeightM": 0.8,
-        "waveDirectionDeg": 98,
-        "wavePeriodS": 6.2,
-        "currentVelocityKmh": 1.3,
-        "currentDirectionDeg": 225,
-        "seaSurfaceTemperatureC": 16.1
+        "waveHeightM": 1.38,
+        "waveDirectionDeg": 77,
+        "wavePeriodS": 7.4,
+        "currentVelocityKmh": 0.9,
+        "currentDirectionDeg": 233,
+        "seaSurfaceTemperatureC": 15.9
       }
     },
     {
@@ -92,14 +92,14 @@
         "latitude": -46.125,
         "longitude": -65.70833
       },
-      "validAt": "2026-12-10T18:45:00.000Z",
+      "validAt": "2026-12-11T20:00:00.000Z",
       "values": {
-        "waveHeightM": 0.78,
-        "waveDirectionDeg": 83,
-        "wavePeriodS": 5.25,
-        "currentVelocityKmh": 1.8,
-        "currentDirectionDeg": 276,
-        "seaSurfaceTemperatureC": 14.7
+        "waveHeightM": 0.98,
+        "waveDirectionDeg": 78,
+        "wavePeriodS": 5.55,
+        "currentVelocityKmh": 0.9,
+        "currentDirectionDeg": 323,
+        "seaSurfaceTemperatureC": 15.3
       }
     },
     {
@@ -114,14 +114,14 @@
         "latitude": -50.791668,
         "longitude": -67.20833
       },
-      "validAt": "2026-12-10T18:45:00.000Z",
+      "validAt": "2026-12-11T20:00:00.000Z",
       "values": {
-        "waveHeightM": 0.92,
-        "waveDirectionDeg": 63,
-        "wavePeriodS": 5.65,
+        "waveHeightM": 0.8,
+        "waveDirectionDeg": 40,
+        "wavePeriodS": 5.2,
         "currentVelocityKmh": 1.7,
-        "currentDirectionDeg": 131,
-        "seaSurfaceTemperatureC": 11.4
+        "currentDirectionDeg": 148,
+        "seaSurfaceTemperatureC": 11.7
       }
     },
     {
@@ -136,14 +136,14 @@
         "latitude": -54.125,
         "longitude": -63.791656
       },
-      "validAt": "2026-12-10T18:45:00.000Z",
+      "validAt": "2026-12-11T20:00:00.000Z",
       "values": {
-        "waveHeightM": 1.04,
-        "waveDirectionDeg": 248,
-        "wavePeriodS": 6,
-        "currentVelocityKmh": 1.5,
-        "currentDirectionDeg": 7,
-        "seaSurfaceTemperatureC": 8
+        "waveHeightM": 1.12,
+        "waveDirectionDeg": 220,
+        "wavePeriodS": 6.35,
+        "currentVelocityKmh": 1.9,
+        "currentDirectionDeg": 326,
+        "seaSurfaceTemperatureC": 8.5
       }
     }
   ]
