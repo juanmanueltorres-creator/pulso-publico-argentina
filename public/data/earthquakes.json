@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-12T03:16:23.124Z",
-  "sourceCheckedAt": "2026-12-12T03:16:23.124Z",
+  "generatedAt": "2026-12-12T19:29:56.757Z",
+  "sourceCheckedAt": "2026-12-12T19:29:56.757Z",
   "window": {
     "hours": 168
   },
@@ -23,78 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-faada3cb9732c0f7",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-05T00:19:46-03:00",
-      "latitude": -37.486,
-      "longitude": -69.392,
-      "magnitude": 2.5,
-      "depthKm": 7,
-      "place": null,
-      "province": "NEUQUEN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-d723562700e78d77",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-05T02:26:50-03:00",
-      "latitude": -31.294,
-      "longitude": -68.883,
-      "magnitude": 2.7,
-      "depthKm": 113,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-76cb8a7a2c43edce",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-05T02:32:30-03:00",
-      "latitude": -31.587,
-      "longitude": -69.38,
-      "magnitude": 3.4,
-      "depthKm": 114,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-0037e616cf71c599",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-05T08:06:54-03:00",
-      "latitude": -24.193,
-      "longitude": -67.023,
-      "magnitude": 3,
-      "depthKm": 206,
-      "place": null,
-      "province": "SALTA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-772dbf1ade32b5da",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-05T10:10:02-03:00",
-      "latitude": -28.07,
-      "longitude": -69.25,
-      "magnitude": 2.8,
-      "depthKm": 133,
-      "place": null,
-      "province": "LA RIOJA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-1f8db137ae3113d4",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-05T13:26:37-03:00",
-      "latitude": -27.885,
-      "longitude": -66.717,
-      "magnitude": 2.8,
-      "depthKm": 181,
-      "place": null,
-      "province": "CATAMARCA",
-      "intensityText": null
-    },
     {
       "id": "inpres-3df9165a829113df",
       "kind": "earthquake",
@@ -754,6 +682,66 @@
       "place": null,
       "province": "SAN JUAN",
       "intensityText": null
+    },
+    {
+      "id": "inpres-e5fb329e4b68452a",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-12T00:57:13-03:00",
+      "latitude": -31.805,
+      "longitude": -69.701,
+      "magnitude": 2.6,
+      "depthKm": 110,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-18395dfb2a6d9f1f",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-12T06:37:06-03:00",
+      "latitude": -24.317,
+      "longitude": -67.219,
+      "magnitude": 4.3,
+      "depthKm": 183,
+      "place": null,
+      "province": "SALTA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-6fbc5844b36a8d19",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-12T08:43:36-03:00",
+      "latitude": -31.228,
+      "longitude": -68.404,
+      "magnitude": 3.3,
+      "depthKm": 103,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-9ebbeeb1523188b8",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-12T09:19:38-03:00",
+      "latitude": -38.277,
+      "longitude": -68.956,
+      "magnitude": 3,
+      "depthKm": 7,
+      "place": null,
+      "province": "NEUQUEN",
+      "intensityText": "II a III -AÃ±elo, Neuquén. II a III -AÃ±elo, Neuquén"
+    },
+    {
+      "id": "inpres-d6638b7fc800d36e",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-12T12:32:40-03:00",
+      "latitude": -38.269,
+      "longitude": -68.983,
+      "magnitude": 3.3,
+      "depthKm": 11,
+      "place": null,
+      "province": "NEUQUEN",
+      "intensityText": "II a III -AÃ±elo, Neuquén"
     }
   ]
 }
