@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-12T19:29:56.757Z",
-  "sourceCheckedAt": "2026-12-12T19:29:56.757Z",
+  "generatedAt": "2026-12-13T08:30:35.161Z",
+  "sourceCheckedAt": "2026-12-13T08:30:35.161Z",
   "window": {
     "hours": 168
   },
@@ -23,18 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-3df9165a829113df",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-05T19:16:06-03:00",
-      "latitude": -31.581,
-      "longitude": -68.756,
-      "magnitude": 3.4,
-      "depthKm": 106,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
     {
       "id": "inpres-e3111a90ba2478ac",
       "kind": "earthquake",
@@ -742,6 +730,42 @@
       "place": null,
       "province": "NEUQUEN",
       "intensityText": "II a III -AÃ±elo, Neuquén"
+    },
+    {
+      "id": "inpres-c8047bdd68b85200",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-12T19:11:08-03:00",
+      "latitude": -28.056,
+      "longitude": -66.603,
+      "magnitude": 3.2,
+      "depthKm": 169,
+      "place": null,
+      "province": "CATAMARCA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-3a1c45394dc28ef3",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-12T21:43:01-03:00",
+      "latitude": -31.39,
+      "longitude": -68.55,
+      "magnitude": 3,
+      "depthKm": 106,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-3ecef447d9a8c4cc",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-12T22:26:30-03:00",
+      "latitude": -31.515,
+      "longitude": -69.459,
+      "magnitude": 2.5,
+      "depthKm": 107,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
     }
   ]
 }
