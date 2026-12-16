@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-16T17:54:20.078Z",
-  "sourceCheckedAt": "2026-12-16T17:54:20.078Z",
+  "generatedAt": "2026-12-16T23:57:54.475Z",
+  "sourceCheckedAt": "2026-12-16T23:57:54.475Z",
   "window": {
     "hours": 168
   },
@@ -23,54 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-95091478ed3c6f39",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-09T18:16:35-03:00",
-      "latitude": -28.96,
-      "longitude": -67.475,
-      "magnitude": 3.6,
-      "depthKm": 128,
-      "place": null,
-      "province": "LA RIOJA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-f17ae4d897d89c29",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-09T18:32:40-03:00",
-      "latitude": -54.598,
-      "longitude": -68.379,
-      "magnitude": 2.9,
-      "depthKm": 10,
-      "place": null,
-      "province": "TIERRA DEL FUEGO",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-b1f74d28f161224a",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-09T18:57:16-03:00",
-      "latitude": -31.959,
-      "longitude": -68.155,
-      "magnitude": 2.9,
-      "depthKm": 110,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-c5d4fb18d528bb1f",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-09T20:53:21-03:00",
-      "latitude": -54.601,
-      "longitude": -68.386,
-      "magnitude": 2.6,
-      "depthKm": 6,
-      "place": null,
-      "province": "TIERRA DEL FUEGO",
-      "intensityText": null
-    },
     {
       "id": "inpres-3fc49769894f2379",
       "kind": "earthquake",
@@ -910,6 +862,90 @@
       "place": null,
       "province": "SANTA CRUZ",
       "intensityText": "II a III -El Calafate, Santa Cruz"
+    },
+    {
+      "id": "inpres-6249a96e92b8f2b9",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-16T09:39:08-03:00",
+      "latitude": -38.073,
+      "longitude": -68.633,
+      "magnitude": 2.5,
+      "depthKm": 13,
+      "place": null,
+      "province": "NEUQUEN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-5d376c7048dbac4f",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-16T09:53:07-03:00",
+      "latitude": -31.829,
+      "longitude": -69.935,
+      "magnitude": 2.6,
+      "depthKm": 114,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-813eed79d5692d89",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-16T11:41:34-03:00",
+      "latitude": -31.756,
+      "longitude": -70.388,
+      "magnitude": 2.5,
+      "depthKm": 127,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-01a8739e619d9792",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-16T15:04:50-03:00",
+      "latitude": -31.277,
+      "longitude": -68.758,
+      "magnitude": 2.5,
+      "depthKm": 101,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-433a2ba9bd5940de",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-16T15:36:41-03:00",
+      "latitude": -26.016,
+      "longitude": -66.77,
+      "magnitude": 3.2,
+      "depthKm": 11,
+      "place": null,
+      "province": "CATAMARCA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-63c6fe462fd2bd16",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-16T17:32:09-03:00",
+      "latitude": -24.067,
+      "longitude": -66.806,
+      "magnitude": 3.3,
+      "depthKm": 213,
+      "place": null,
+      "province": "JUJUY",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-f13cda31a890ffbc",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-16T20:00:29-03:00",
+      "latitude": -31.192,
+      "longitude": -68.38,
+      "magnitude": 2.5,
+      "depthKm": 103,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
     }
   ]
 }
