@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-16T06:29:07.009Z",
-  "sourceCheckedAt": "2026-12-16T06:29:07.009Z",
+  "generatedAt": "2026-12-16T17:54:20.078Z",
+  "sourceCheckedAt": "2026-12-16T17:54:20.078Z",
   "window": {
     "hours": 168
   },
@@ -23,66 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-0199363d667c4ccc",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-09T05:10:57-03:00",
-      "latitude": -24.183,
-      "longitude": -66.795,
-      "magnitude": 2.5,
-      "depthKm": 187,
-      "place": null,
-      "province": "SALTA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-884f3c4b359b741b",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-09T07:05:42-03:00",
-      "latitude": -54.616,
-      "longitude": -68.446,
-      "magnitude": 2.5,
-      "depthKm": 21,
-      "place": null,
-      "province": "TIERRA DEL FUEGO",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-3a75b72b55026171",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-09T09:06:55-03:00",
-      "latitude": -54.614,
-      "longitude": -68.419,
-      "magnitude": 3,
-      "depthKm": 18,
-      "place": null,
-      "province": "TIERRA DEL FUEGO",
-      "intensityText": "II a III -Ushuaia, Tierra del Fuego"
-    },
-    {
-      "id": "inpres-b98f472cc012ec0a",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-09T09:13:31-03:00",
-      "latitude": -54.605,
-      "longitude": -68.399,
-      "magnitude": 2.7,
-      "depthKm": 17,
-      "place": null,
-      "province": "TIERRA DEL FUEGO",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-87ca1fed1b703ffd",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-09T13:07:03-03:00",
-      "latitude": -31.159,
-      "longitude": -69.128,
-      "magnitude": 4,
-      "depthKm": 117,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": "II a III -Ciudad de San Juan"
-    },
     {
       "id": "inpres-95091478ed3c6f39",
       "kind": "earthquake",
@@ -744,6 +684,18 @@
       "intensityText": null
     },
     {
+      "id": "inpres-3c4e8c241e071c96",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-14T05:35:25-03:00",
+      "latitude": -26.007,
+      "longitude": -66.795,
+      "magnitude": 2.5,
+      "depthKm": 6,
+      "place": null,
+      "province": "CATAMARCA",
+      "intensityText": null
+    },
+    {
       "id": "inpres-851d98883cfebd8a",
       "kind": "earthquake",
       "occurredAt": "2026-12-14T05:49:53-03:00",
@@ -900,28 +852,64 @@
       "intensityText": null
     },
     {
-      "id": "inpres-34154495db830ec1",
+      "id": "inpres-8d60bfbc8cec5340",
       "kind": "earthquake",
-      "occurredAt": "2026-12-15T22:29:06-03:00",
-      "latitude": -28.79,
-      "longitude": -67.35,
-      "magnitude": 2.7,
-      "depthKm": 135,
+      "occurredAt": "2026-12-15T20:18:52-03:00",
+      "latitude": -37.498,
+      "longitude": -69.38,
+      "magnitude": 2.5,
+      "depthKm": 8,
+      "place": null,
+      "province": "NEUQUEN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-524d53979f933fe6",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-15T22:29:05-03:00",
+      "latitude": -28.815,
+      "longitude": -67.345,
+      "magnitude": 2.8,
+      "depthKm": 140,
       "place": null,
       "province": "LA RIOJA",
       "intensityText": null
     },
     {
-      "id": "inpres-9999b3f0a62cca10",
+      "id": "inpres-626cda76a9864cec",
       "kind": "earthquake",
-      "occurredAt": "2026-12-15T23:13:02-03:00",
-      "latitude": -31.27,
-      "longitude": -68.41,
-      "magnitude": 2.9,
+      "occurredAt": "2026-12-15T23:13:00-03:00",
+      "latitude": -31.259,
+      "longitude": -68.398,
+      "magnitude": 3,
+      "depthKm": 105,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-555525628f474340",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-16T08:13:11-03:00",
+      "latitude": -31.177,
+      "longitude": -68.899,
+      "magnitude": 2.5,
       "depthKm": 98,
       "place": null,
       "province": "SAN JUAN",
       "intensityText": null
+    },
+    {
+      "id": "inpres-5266177045ded19e",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-16T08:53:09-03:00",
+      "latitude": -50.375,
+      "longitude": -72.343,
+      "magnitude": 2.3,
+      "depthKm": 6,
+      "place": null,
+      "province": "SANTA CRUZ",
+      "intensityText": "II a III -El Calafate, Santa Cruz"
     }
   ]
 }
