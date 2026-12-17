@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-17T12:52:12.186Z",
-  "sourceCheckedAt": "2026-12-17T12:52:12.186Z",
+  "generatedAt": "2026-12-17T18:21:02.646Z",
+  "sourceCheckedAt": "2026-12-17T18:21:02.646Z",
   "window": {
     "hours": 168
   },
@@ -23,30 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-c3fde56415738dc5",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-10T10:13:34-03:00",
-      "latitude": -31.541,
-      "longitude": -68.437,
-      "magnitude": 2.6,
-      "depthKm": 110,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-c5277fdd70f4548a",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-10T13:56:48-03:00",
-      "latitude": -23.849,
-      "longitude": -66.771,
-      "magnitude": 4.2,
-      "depthKm": 217,
-      "place": null,
-      "province": "JUJUY",
-      "intensityText": null
-    },
     {
       "id": "inpres-8ce684d6050ea315",
       "kind": "earthquake",
@@ -732,6 +708,18 @@
       "intensityText": null
     },
     {
+      "id": "inpres-9a415b6a8c743eaa",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-16T01:26:19-03:00",
+      "latitude": -28.684,
+      "longitude": -67.724,
+      "magnitude": 2.8,
+      "depthKm": 118,
+      "place": null,
+      "province": "LA RIOJA",
+      "intensityText": null
+    },
+    {
       "id": "inpres-555525628f474340",
       "kind": "earthquake",
       "occurredAt": "2026-12-16T08:13:11-03:00",
@@ -885,6 +873,42 @@
       "depthKm": 235,
       "place": null,
       "province": "JUJUY",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-8e4f067cd3c2957d",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-17T12:31:13-03:00",
+      "latitude": -33.459,
+      "longitude": -68.282,
+      "magnitude": 3.1,
+      "depthKm": 10,
+      "place": null,
+      "province": "MENDOZA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-c05c298019eda962",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-17T13:24:17-03:00",
+      "latitude": -34.01,
+      "longitude": -68.513,
+      "magnitude": 2.8,
+      "depthKm": 11,
+      "place": null,
+      "province": "MENDOZA",
+      "intensityText": "II a III -Ciudad de Mendoza. II a III -San Rafael, Mendoza"
+    },
+    {
+      "id": "inpres-250fcf2ddaf738c0",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-17T14:19:38-03:00",
+      "latitude": -31.681,
+      "longitude": -69.331,
+      "magnitude": 2.7,
+      "depthKm": 100,
+      "place": null,
+      "province": "SAN JUAN",
       "intensityText": null
     }
   ]
