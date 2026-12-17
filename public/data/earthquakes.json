@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-16T23:57:54.475Z",
-  "sourceCheckedAt": "2026-12-16T23:57:54.475Z",
+  "generatedAt": "2026-12-17T05:41:01.028Z",
+  "sourceCheckedAt": "2026-12-17T05:41:01.028Z",
   "window": {
     "hours": 168
   },
@@ -23,18 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-3fc49769894f2379",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-09T23:26:38-03:00",
-      "latitude": -54.654,
-      "longitude": -68.518,
-      "magnitude": 2.7,
-      "depthKm": 25,
-      "place": null,
-      "province": "TIERRA DEL FUEGO",
-      "intensityText": null
-    },
     {
       "id": "inpres-fe2dfe27cb7058bc",
       "kind": "earthquake",
@@ -945,6 +933,54 @@
       "depthKm": 103,
       "place": null,
       "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-8a131f93a09b2495",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-16T22:40:49-03:00",
+      "latitude": -23.02,
+      "longitude": -66.6,
+      "magnitude": 2.9,
+      "depthKm": 244,
+      "place": null,
+      "province": "JUJUY",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-0c87aee7f1c05229",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-17T00:06:10-03:00",
+      "latitude": -28.76,
+      "longitude": -67.25,
+      "magnitude": 4,
+      "depthKm": 134,
+      "place": null,
+      "province": "LA RIOJA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-7530d2b13cc3d4ee",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-17T01:01:41-03:00",
+      "latitude": -38.02,
+      "longitude": -68.62,
+      "magnitude": 2.6,
+      "depthKm": 10,
+      "place": null,
+      "province": "NEUQUEN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-0dee92340a6a60c4",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-17T02:14:39-03:00",
+      "latitude": -23.41,
+      "longitude": -66.8,
+      "magnitude": 2.6,
+      "depthKm": 229,
+      "place": null,
+      "province": "JUJUY",
       "intensityText": null
     }
   ]
