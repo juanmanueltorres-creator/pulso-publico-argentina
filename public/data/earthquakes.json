@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-17T22:44:55.222Z",
-  "sourceCheckedAt": "2026-12-17T22:44:55.222Z",
+  "generatedAt": "2026-12-18T02:10:15.115Z",
+  "sourceCheckedAt": "2026-12-18T02:10:15.115Z",
   "window": {
     "hours": 168
   },
@@ -23,18 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-05cd468c609baf81",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-10T21:25:54-03:00",
-      "latitude": -54.666,
-      "longitude": -68.505,
-      "magnitude": 2.5,
-      "depthKm": 26,
-      "place": null,
-      "province": "TIERRA DEL FUEGO",
-      "intensityText": null
-    },
     {
       "id": "inpres-f0a93e4815280c6b",
       "kind": "earthquake",
@@ -909,6 +897,42 @@
       "depthKm": 198,
       "place": null,
       "province": "SALTA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-b103c3f2b7358ffb",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-17T19:42:21-03:00",
+      "latitude": -31.515,
+      "longitude": -68.59,
+      "magnitude": 2.9,
+      "depthKm": 103,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-0da87fd2106d0a25",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-17T20:03:16-03:00",
+      "latitude": -33.287,
+      "longitude": -67.135,
+      "magnitude": 3.1,
+      "depthKm": 203,
+      "place": null,
+      "province": "SAN LUIS",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-0f0478453e5ed7d8",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-17T20:20:02-03:00",
+      "latitude": -22.883,
+      "longitude": -66.765,
+      "magnitude": 4.2,
+      "depthKm": 219,
+      "place": null,
+      "province": "JUJUY",
       "intensityText": null
     }
   ]
