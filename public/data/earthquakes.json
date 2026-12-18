@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-18T02:10:15.115Z",
-  "sourceCheckedAt": "2026-12-18T02:10:15.115Z",
+  "generatedAt": "2026-12-18T09:27:06.365Z",
+  "sourceCheckedAt": "2026-12-18T09:27:06.365Z",
   "window": {
     "hours": 168
   },
@@ -23,30 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-f0a93e4815280c6b",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-11T00:35:23-03:00",
-      "latitude": -28.955,
-      "longitude": -67.539,
-      "magnitude": 2.4,
-      "depthKm": 13,
-      "place": null,
-      "province": "LA RIOJA",
-      "intensityText": "II a III -Chilecito, La Rioja. II a III -Famatina, La Rioja"
-    },
-    {
-      "id": "inpres-c0a3f452e5b91aca",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-11T04:02:14-03:00",
-      "latitude": -24.158,
-      "longitude": -67.156,
-      "magnitude": 3.4,
-      "depthKm": 195,
-      "place": null,
-      "province": "SALTA",
-      "intensityText": null
-    },
     {
       "id": "inpres-636c872c4503bfc0",
       "kind": "earthquake",
@@ -933,6 +909,18 @@
       "depthKm": 219,
       "place": null,
       "province": "JUJUY",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-2c5e454f1d60ca87",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-18T02:23:57-03:00",
+      "latitude": -38.08,
+      "longitude": -68.6,
+      "magnitude": 3.1,
+      "depthKm": 10,
+      "place": null,
+      "province": "NEUQUEN",
       "intensityText": null
     }
   ]
