@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-18T16:11:34.136Z",
-  "sourceCheckedAt": "2026-12-18T16:11:34.136Z",
+  "generatedAt": "2026-12-18T21:05:23.000Z",
+  "sourceCheckedAt": "2026-12-18T21:05:23.000Z",
   "window": {
     "hours": 168
   },
@@ -23,18 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-bf9fa72df972ace6",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-11T16:36:05-03:00",
-      "latitude": -28.58,
-      "longitude": -67.345,
-      "magnitude": 2.5,
-      "depthKm": 121,
-      "place": null,
-      "province": "LA RIOJA",
-      "intensityText": null
-    },
     {
       "id": "inpres-d40985d689e36daa",
       "kind": "earthquake",
@@ -900,6 +888,18 @@
       "intensityText": null
     },
     {
+      "id": "inpres-df878710ab547164",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-18T09:01:04-03:00",
+      "latitude": -31.5,
+      "longitude": -66.841,
+      "magnitude": 2.5,
+      "depthKm": 132,
+      "place": null,
+      "province": "LA RIOJA",
+      "intensityText": null
+    },
+    {
       "id": "inpres-4a4d3e4fc00fc5f1",
       "kind": "earthquake",
       "occurredAt": "2026-12-18T10:13:05-03:00",
@@ -945,6 +945,42 @@
       "depthKm": 5,
       "place": null,
       "province": "NEUQUEN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-4ca834a99d31ce74",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-18T11:42:00-03:00",
+      "latitude": -25.934,
+      "longitude": -66.764,
+      "magnitude": 2.5,
+      "depthKm": 5,
+      "place": null,
+      "province": "SALTA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-eea2629c7a83121a",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-18T14:56:09-03:00",
+      "latitude": -31.968,
+      "longitude": -68.29,
+      "magnitude": 2.7,
+      "depthKm": 103,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-238b20a9e9293be8",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-18T16:47:31-03:00",
+      "latitude": -28.653,
+      "longitude": -67.545,
+      "magnitude": 2.5,
+      "depthKm": 130,
+      "place": null,
+      "province": "LA RIOJA",
       "intensityText": null
     }
   ]
