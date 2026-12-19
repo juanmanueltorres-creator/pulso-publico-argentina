@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "thermal-hotspot",
-  "generatedAt": "2026-12-19T08:25:06.230Z",
-  "sourceCheckedAt": "2026-12-19T08:25:06.230Z",
+  "generatedAt": "2026-12-19T14:29:43.257Z",
+  "sourceCheckedAt": "2026-12-19T14:29:43.257Z",
   "window": {
     "hours": 24
   },
