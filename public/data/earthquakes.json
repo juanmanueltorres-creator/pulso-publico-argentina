@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-19T11:58:46.142Z",
-  "sourceCheckedAt": "2026-12-19T11:58:46.142Z",
+  "generatedAt": "2026-12-19T16:56:28.955Z",
+  "sourceCheckedAt": "2026-12-19T16:56:28.955Z",
   "window": {
     "hours": 168
   },
@@ -23,42 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-1a83b1713c2a3f0a",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-12T09:05:33-03:00",
-      "latitude": -31.219,
-      "longitude": -68.304,
-      "magnitude": 2.6,
-      "depthKm": 107,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-9ebbeeb1523188b8",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-12T09:19:38-03:00",
-      "latitude": -38.277,
-      "longitude": -68.956,
-      "magnitude": 3,
-      "depthKm": 7,
-      "place": null,
-      "province": "NEUQUEN",
-      "intensityText": "II a III -Añelo, Neuquén"
-    },
-    {
-      "id": "inpres-d6638b7fc800d36e",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-12T12:32:40-03:00",
-      "latitude": -38.269,
-      "longitude": -68.983,
-      "magnitude": 3.3,
-      "depthKm": 11,
-      "place": null,
-      "province": "NEUQUEN",
-      "intensityText": "II a III -Añelo, Neuquén"
-    },
     {
       "id": "inpres-c8047bdd68b85200",
       "kind": "earthquake",
@@ -945,6 +909,30 @@
       "depthKm": 8,
       "place": null,
       "province": "NEUQUEN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-7796f8b78edbc745",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-19T11:37:51-03:00",
+      "latitude": -38.06,
+      "longitude": -68.583,
+      "magnitude": 3.5,
+      "depthKm": 5,
+      "place": null,
+      "province": "NEUQUEN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-9b395604df15db9b",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-19T13:15:45-03:00",
+      "latitude": -25.63,
+      "longitude": -68.3,
+      "magnitude": 3.9,
+      "depthKm": 158,
+      "place": null,
+      "province": "CATAMARCA",
       "intensityText": null
     }
   ]
