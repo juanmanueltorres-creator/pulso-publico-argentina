@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-19T16:56:28.955Z",
-  "sourceCheckedAt": "2026-12-19T16:56:28.955Z",
+  "generatedAt": "2026-12-19T20:12:51.558Z",
+  "sourceCheckedAt": "2026-12-19T20:12:51.558Z",
   "window": {
     "hours": 168
   },
@@ -924,13 +924,13 @@
       "intensityText": null
     },
     {
-      "id": "inpres-9b395604df15db9b",
+      "id": "inpres-f6f6ce7b8d261b7d",
       "kind": "earthquake",
       "occurredAt": "2026-12-19T13:15:45-03:00",
-      "latitude": -25.63,
-      "longitude": -68.3,
-      "magnitude": 3.9,
-      "depthKm": 158,
+      "latitude": -25.594,
+      "longitude": -68.23,
+      "magnitude": 2.9,
+      "depthKm": 134,
       "place": null,
       "province": "CATAMARCA",
       "intensityText": null
