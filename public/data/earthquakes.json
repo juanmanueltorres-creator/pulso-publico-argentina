@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-19T23:50:21.098Z",
-  "sourceCheckedAt": "2026-12-19T23:50:21.098Z",
+  "generatedAt": "2026-12-20T04:49:19.369Z",
+  "sourceCheckedAt": "2026-12-20T04:49:19.369Z",
   "window": {
     "hours": 168
   },
@@ -23,54 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-3a1c45394dc28ef3",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-12T21:43:01-03:00",
-      "latitude": -31.39,
-      "longitude": -68.55,
-      "magnitude": 3,
-      "depthKm": 106,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-3ecef447d9a8c4cc",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-12T22:26:30-03:00",
-      "latitude": -31.515,
-      "longitude": -69.459,
-      "magnitude": 2.5,
-      "depthKm": 107,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-8badb8670aff451e",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-12T23:24:19-03:00",
-      "latitude": -31.845,
-      "longitude": -69.806,
-      "magnitude": 2.5,
-      "depthKm": 104,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-5b7cc108103a00ad",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-13T00:27:57-03:00",
-      "latitude": -33.563,
-      "longitude": -68.778,
-      "magnitude": 2.9,
-      "depthKm": 3,
-      "place": null,
-      "province": "MENDOZA",
-      "intensityText": null
-    },
     {
       "id": "inpres-2c37871b81862219",
       "kind": "earthquake",
@@ -921,6 +873,42 @@
       "depthKm": 134,
       "place": null,
       "province": "CATAMARCA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-fbcccc8b906f33dc",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-19T20:44:14-03:00",
+      "latitude": -33.337,
+      "longitude": -64.795,
+      "magnitude": 2.8,
+      "depthKm": 9,
+      "place": null,
+      "province": "CORDOBA",
+      "intensityText": "III -Sampacho, Córdoba. II a III -Villa Mercedes, San Luis"
+    },
+    {
+      "id": "inpres-0e7cfed438bb3d64",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-19T22:19:50-03:00",
+      "latitude": -28.726,
+      "longitude": -67.19,
+      "magnitude": 2.7,
+      "depthKm": 18,
+      "place": null,
+      "province": "LA RIOJA",
+      "intensityText": "II a III -Los Molinos, La Rioja. II a III -Famatina, La Rioja"
+    },
+    {
+      "id": "inpres-4ddf5530ff5c8d6f",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-20T00:19:29-03:00",
+      "latitude": -24.27,
+      "longitude": -67.21,
+      "magnitude": 3,
+      "depthKm": 199,
+      "place": null,
+      "province": "SALTA",
       "intensityText": null
     }
   ]
