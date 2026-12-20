@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-20T16:05:16.256Z",
-  "sourceCheckedAt": "2026-12-20T16:05:16.256Z",
+  "generatedAt": "2026-12-20T19:59:10.939Z",
+  "sourceCheckedAt": "2026-12-20T19:59:10.939Z",
   "window": {
     "hours": 168
   },
@@ -23,18 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-28c9e9a1a538762c",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-13T15:26:56-03:00",
-      "latitude": -32.077,
-      "longitude": -69.372,
-      "magnitude": 2.6,
-      "depthKm": 108,
-      "place": null,
-      "province": "MENDOZA",
-      "intensityText": null
-    },
     {
       "id": "inpres-2992d29551be790d",
       "kind": "earthquake",
@@ -864,15 +852,27 @@
       "intensityText": null
     },
     {
-      "id": "inpres-f2bb6201181423a7",
+      "id": "inpres-024844edc966a962",
       "kind": "earthquake",
       "occurredAt": "2026-12-20T11:41:02-03:00",
-      "latitude": -23.01,
-      "longitude": -66.66,
-      "magnitude": 4.1,
-      "depthKm": 241,
+      "latitude": -23.169,
+      "longitude": -66.732,
+      "magnitude": 4.2,
+      "depthKm": 234,
       "place": null,
       "province": "JUJUY",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-94c631e069ed9590",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-20T16:40:12-03:00",
+      "latitude": -38.29,
+      "longitude": -68.77,
+      "magnitude": 3.3,
+      "depthKm": 10,
+      "place": null,
+      "province": "NEUQUEN",
       "intensityText": null
     }
   ]
