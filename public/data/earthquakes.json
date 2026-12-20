@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-20T10:44:41.416Z",
-  "sourceCheckedAt": "2026-12-20T10:44:41.416Z",
+  "generatedAt": "2026-12-20T16:05:16.256Z",
+  "sourceCheckedAt": "2026-12-20T16:05:16.256Z",
   "window": {
     "hours": 168
   },
@@ -23,42 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-c5cfd6f2be9fb73c",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-13T09:38:50-03:00",
-      "latitude": -32.381,
-      "longitude": -69.562,
-      "magnitude": 2.6,
-      "depthKm": 112,
-      "place": null,
-      "province": "MENDOZA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-ced2b3e0d480fe57",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-13T09:51:00-03:00",
-      "latitude": -30.284,
-      "longitude": -66.449,
-      "magnitude": 2.8,
-      "depthKm": 8,
-      "place": null,
-      "province": "LA RIOJA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-df50f44674730da0",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-13T11:40:08-03:00",
-      "latitude": -28.917,
-      "longitude": -67.246,
-      "magnitude": 2.8,
-      "depthKm": 128,
-      "place": null,
-      "province": "LA RIOJA",
-      "intensityText": null
-    },
     {
       "id": "inpres-28c9e9a1a538762c",
       "kind": "earthquake",
@@ -888,27 +852,27 @@
       "intensityText": "II a III -Los Molinos, La Rioja. II a III -Famatina, La Rioja"
     },
     {
-      "id": "inpres-4ddf5530ff5c8d6f",
+      "id": "inpres-e45a3f6217dce42a",
       "kind": "earthquake",
-      "occurredAt": "2026-12-20T00:19:29-03:00",
-      "latitude": -24.27,
-      "longitude": -67.21,
-      "magnitude": 3,
-      "depthKm": 199,
+      "occurredAt": "2026-12-20T00:19:28-03:00",
+      "latitude": -24.309,
+      "longitude": -67.248,
+      "magnitude": 3.5,
+      "depthKm": 188,
       "place": null,
       "province": "SALTA",
       "intensityText": null
     },
     {
-      "id": "inpres-b4c7fe81f4aa9d93",
+      "id": "inpres-f2bb6201181423a7",
       "kind": "earthquake",
-      "occurredAt": "2026-12-20T06:48:42-03:00",
-      "latitude": -31.32,
-      "longitude": -69.15,
-      "magnitude": 2.5,
-      "depthKm": 103,
+      "occurredAt": "2026-12-20T11:41:02-03:00",
+      "latitude": -23.01,
+      "longitude": -66.66,
+      "magnitude": 4.1,
+      "depthKm": 241,
       "place": null,
-      "province": "SAN JUAN",
+      "province": "JUJUY",
       "intensityText": null
     }
   ]
