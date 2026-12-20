@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-20T19:59:10.939Z",
-  "sourceCheckedAt": "2026-12-20T19:59:10.939Z",
+  "generatedAt": "2026-12-20T23:26:17.652Z",
+  "sourceCheckedAt": "2026-12-20T23:26:17.652Z",
   "window": {
     "hours": 168
   },
@@ -864,15 +864,27 @@
       "intensityText": null
     },
     {
-      "id": "inpres-94c631e069ed9590",
+      "id": "inpres-f45987655e86df46",
       "kind": "earthquake",
-      "occurredAt": "2026-12-20T16:40:12-03:00",
-      "latitude": -38.29,
-      "longitude": -68.77,
-      "magnitude": 3.3,
-      "depthKm": 10,
+      "occurredAt": "2026-12-20T16:40:11-03:00",
+      "latitude": -38.295,
+      "longitude": -68.757,
+      "magnitude": 3.4,
+      "depthKm": 5,
       "place": null,
       "province": "NEUQUEN",
+      "intensityText": "III -Añelo, Neuquén"
+    },
+    {
+      "id": "inpres-1e6e39f54bc1d112",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-20T18:55:55-03:00",
+      "latitude": -28.67,
+      "longitude": -69.54,
+      "magnitude": 2.6,
+      "depthKm": 110,
+      "place": null,
+      "province": "SAN JUAN",
       "intensityText": null
     }
   ]
