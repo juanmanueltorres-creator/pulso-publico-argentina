@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-22T03:51:50.049Z",
-  "sourceCheckedAt": "2026-12-22T03:51:50.049Z",
+  "generatedAt": "2026-12-22T11:26:02.988Z",
+  "sourceCheckedAt": "2026-12-22T11:26:02.988Z",
   "window": {
     "hours": 168
   },
@@ -23,18 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-49ea7586140ad5a6",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-15T03:43:48-03:00",
-      "latitude": -22.981,
-      "longitude": -66.608,
-      "magnitude": 3.9,
-      "depthKm": 225,
-      "place": null,
-      "province": "JUJUY",
-      "intensityText": null
-    },
     {
       "id": "inpres-b5ce6996bfb29385",
       "kind": "earthquake",
@@ -816,16 +804,16 @@
       "intensityText": null
     },
     {
-      "id": "inpres-53a9193f71bc8371",
+      "id": "inpres-45bc61be41b6f2c7",
       "kind": "earthquake",
-      "occurredAt": "2026-12-22T00:31:09-03:00",
-      "latitude": -33.07,
-      "longitude": -67.99,
-      "magnitude": 2.9,
-      "depthKm": 10,
+      "occurredAt": "2026-12-22T00:31:06-03:00",
+      "latitude": -33.084,
+      "longitude": -68.011,
+      "magnitude": 2.6,
+      "depthKm": 6,
       "place": null,
       "province": "MENDOZA",
-      "intensityText": null
+      "intensityText": "II a III -Santa Rosa, Mendoza. II a III -San Martín, Mendoza"
     }
   ]
 }
