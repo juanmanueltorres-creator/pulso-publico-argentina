@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-21T22:32:46.883Z",
-  "sourceCheckedAt": "2026-12-21T22:32:46.883Z",
+  "generatedAt": "2026-12-22T03:51:50.049Z",
+  "sourceCheckedAt": "2026-12-22T03:51:50.049Z",
   "window": {
     "hours": 168
   },
@@ -23,30 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-08340e4bf11100a2",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-14T19:54:08-03:00",
-      "latitude": -31.602,
-      "longitude": -68.616,
-      "magnitude": 2.6,
-      "depthKm": 104,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-d64b212e7f284c41",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-14T21:06:38-03:00",
-      "latitude": -31.386,
-      "longitude": -68.879,
-      "magnitude": 3,
-      "depthKm": 117,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
     {
       "id": "inpres-49ea7586140ad5a6",
       "kind": "earthquake",
@@ -696,6 +672,18 @@
       "intensityText": null
     },
     {
+      "id": "inpres-57c6718b42f1aacf",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-19T16:18:53-03:00",
+      "latitude": -27.264,
+      "longitude": -66.56,
+      "magnitude": 2.5,
+      "depthKm": 11,
+      "place": null,
+      "province": "CATAMARCA",
+      "intensityText": null
+    },
+    {
       "id": "inpres-fbcccc8b906f33dc",
       "kind": "earthquake",
       "occurredAt": "2026-12-19T20:44:14-03:00",
@@ -825,6 +813,18 @@
       "depthKm": 203,
       "place": null,
       "province": "SALTA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-53a9193f71bc8371",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-22T00:31:09-03:00",
+      "latitude": -33.07,
+      "longitude": -67.99,
+      "magnitude": 2.9,
+      "depthKm": 10,
+      "place": null,
+      "province": "MENDOZA",
       "intensityText": null
     }
   ]
