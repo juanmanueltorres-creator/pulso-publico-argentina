@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-22T11:26:02.988Z",
-  "sourceCheckedAt": "2026-12-22T11:26:02.988Z",
+  "generatedAt": "2026-12-22T19:13:24.142Z",
+  "sourceCheckedAt": "2026-12-22T19:13:24.142Z",
   "window": {
     "hours": 168
   },
@@ -23,18 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-b5ce6996bfb29385",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-15T10:57:21-03:00",
-      "latitude": -31.456,
-      "longitude": -68.638,
-      "magnitude": 2.5,
-      "depthKm": 102,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
     {
       "id": "inpres-e98df420788fe516",
       "kind": "earthquake",
@@ -804,6 +792,18 @@
       "intensityText": null
     },
     {
+      "id": "inpres-09fa130cf4dc91e0",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-21T23:04:07-03:00",
+      "latitude": -29.387,
+      "longitude": -68.727,
+      "magnitude": 2.6,
+      "depthKm": 112,
+      "place": null,
+      "province": "LA RIOJA",
+      "intensityText": null
+    },
+    {
       "id": "inpres-45bc61be41b6f2c7",
       "kind": "earthquake",
       "occurredAt": "2026-12-22T00:31:06-03:00",
@@ -814,6 +814,78 @@
       "place": null,
       "province": "MENDOZA",
       "intensityText": "II a III -Santa Rosa, Mendoza. II a III -San Martín, Mendoza"
+    },
+    {
+      "id": "inpres-2e092228abbf4ce2",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-22T00:52:09-03:00",
+      "latitude": -31.385,
+      "longitude": -68.429,
+      "magnitude": 2.8,
+      "depthKm": 99,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-40aa572e7cf5e59b",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-22T01:55:49-03:00",
+      "latitude": -25.072,
+      "longitude": -66.243,
+      "magnitude": 2.2,
+      "depthKm": 10,
+      "place": null,
+      "province": "SALTA",
+      "intensityText": "II a III -Cachi, Salta"
+    },
+    {
+      "id": "inpres-8b060cc91f88b3e0",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-22T10:57:26-03:00",
+      "latitude": -31.319,
+      "longitude": -69.302,
+      "magnitude": 2.6,
+      "depthKm": 104,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-2d30d806e8f9d607",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-22T11:26:40-03:00",
+      "latitude": -25.945,
+      "longitude": -66.945,
+      "magnitude": 2.5,
+      "depthKm": 15,
+      "place": null,
+      "province": "CATAMARCA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-5cf86ecfec06feff",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-22T14:56:28-03:00",
+      "latitude": -31.14,
+      "longitude": -68.559,
+      "magnitude": 2.5,
+      "depthKm": 15,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-137c565112e4befa",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-22T15:14:33-03:00",
+      "latitude": -37.511,
+      "longitude": -69.377,
+      "magnitude": 2.6,
+      "depthKm": 8,
+      "place": null,
+      "province": "NEUQUEN",
+      "intensityText": null
     }
   ]
 }
