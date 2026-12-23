@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "thermal-hotspot",
-  "generatedAt": "2026-12-22T22:20:01.937Z",
-  "sourceCheckedAt": "2026-12-22T22:20:01.937Z",
+  "generatedAt": "2026-12-23T02:47:36.983Z",
+  "sourceCheckedAt": "2026-12-23T02:47:36.983Z",
   "window": {
     "hours": 24
   },
@@ -3720,6 +3720,105 @@
       "longitude": -59.99577,
       "confidence": "nominal",
       "frpMw": 11.99,
+      "sensor": "VIIRS",
+      "satellite": "NOAA20"
+    },
+    {
+      "id": "nasa-firms-06641b0015e0cd76",
+      "kind": "thermal-hotspot",
+      "occurredAt": "2026-12-22T19:46:00.000Z",
+      "latitude": -38.39392,
+      "longitude": -68.68659,
+      "confidence": "low",
+      "frpMw": 3.84,
+      "sensor": "VIIRS",
+      "satellite": "NOAA20"
+    },
+    {
+      "id": "nasa-firms-3a86330e7742ed1c",
+      "kind": "thermal-hotspot",
+      "occurredAt": "2026-12-22T19:46:00.000Z",
+      "latitude": -38.29118,
+      "longitude": -68.71325,
+      "confidence": "nominal",
+      "frpMw": 3.8,
+      "sensor": "VIIRS",
+      "satellite": "NOAA20"
+    },
+    {
+      "id": "nasa-firms-5280dbe9ff72774a",
+      "kind": "thermal-hotspot",
+      "occurredAt": "2026-12-22T19:46:00.000Z",
+      "latitude": -38.38873,
+      "longitude": -68.68813,
+      "confidence": "high",
+      "frpMw": 12.62,
+      "sensor": "VIIRS",
+      "satellite": "NOAA20"
+    },
+    {
+      "id": "nasa-firms-a6a0154132111c3f",
+      "kind": "thermal-hotspot",
+      "occurredAt": "2026-12-22T19:46:00.000Z",
+      "latitude": -38.74646,
+      "longitude": -68.8338,
+      "confidence": "nominal",
+      "frpMw": 3.37,
+      "sensor": "VIIRS",
+      "satellite": "NOAA20"
+    },
+    {
+      "id": "nasa-firms-bdc8202d862f0641",
+      "kind": "thermal-hotspot",
+      "occurredAt": "2026-12-22T19:46:00.000Z",
+      "latitude": -38.2958,
+      "longitude": -68.56987,
+      "confidence": "nominal",
+      "frpMw": 5.13,
+      "sensor": "VIIRS",
+      "satellite": "NOAA20"
+    },
+    {
+      "id": "nasa-firms-c45204e26853de89",
+      "kind": "thermal-hotspot",
+      "occurredAt": "2026-12-22T19:46:00.000Z",
+      "latitude": -38.29542,
+      "longitude": -68.71016,
+      "confidence": "nominal",
+      "frpMw": 5.64,
+      "sensor": "VIIRS",
+      "satellite": "NOAA20"
+    },
+    {
+      "id": "nasa-firms-d91bc8568382d669",
+      "kind": "thermal-hotspot",
+      "occurredAt": "2026-12-22T19:46:00.000Z",
+      "latitude": -38.57555,
+      "longitude": -69.43325,
+      "confidence": "nominal",
+      "frpMw": 3.67,
+      "sensor": "VIIRS",
+      "satellite": "NOAA20"
+    },
+    {
+      "id": "nasa-firms-f5b56d9a6003e895",
+      "kind": "thermal-hotspot",
+      "occurredAt": "2026-12-22T19:46:00.000Z",
+      "latitude": -38.34868,
+      "longitude": -68.68378,
+      "confidence": "low",
+      "frpMw": 2.58,
+      "sensor": "VIIRS",
+      "satellite": "NOAA20"
+    },
+    {
+      "id": "nasa-firms-fab1c3c502393385",
+      "kind": "thermal-hotspot",
+      "occurredAt": "2026-12-22T19:46:00.000Z",
+      "latitude": -38.74557,
+      "longitude": -68.83241,
+      "confidence": "nominal",
+      "frpMw": 3.03,
       "sensor": "VIIRS",
       "satellite": "NOAA20"
     }
