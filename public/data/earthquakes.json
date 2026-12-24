@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-23T21:16:31.826Z",
-  "sourceCheckedAt": "2026-12-23T21:16:31.826Z",
+  "generatedAt": "2026-12-24T02:29:38.270Z",
+  "sourceCheckedAt": "2026-12-24T02:29:38.270Z",
   "window": {
     "hours": 168
   },
@@ -23,30 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-f13cda31a890ffbc",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-16T20:00:29-03:00",
-      "latitude": -31.192,
-      "longitude": -68.38,
-      "magnitude": 2.5,
-      "depthKm": 103,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-a791ef28f269658f",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-16T22:40:49-03:00",
-      "latitude": -22.94,
-      "longitude": -66.955,
-      "magnitude": 3.2,
-      "depthKm": 277,
-      "place": null,
-      "province": "JUJUY",
-      "intensityText": null
-    },
     {
       "id": "inpres-91dde38077f82c6f",
       "kind": "earthquake",
@@ -787,6 +763,42 @@
       "longitude": -68.578,
       "magnitude": 2.8,
       "depthKm": 100,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-75cf610dcf6734b3",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-23T18:36:24-03:00",
+      "latitude": -29.666,
+      "longitude": -68.57,
+      "magnitude": 3,
+      "depthKm": 111,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-130ee705a9ace710",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-23T18:43:02-03:00",
+      "latitude": -31.215,
+      "longitude": -68.767,
+      "magnitude": 2.6,
+      "depthKm": 112,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-867a6e06015b7801",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-23T20:47:16-03:00",
+      "latitude": -31.434,
+      "longitude": -69.088,
+      "magnitude": 3.2,
+      "depthKm": 110,
       "place": null,
       "province": "SAN JUAN",
       "intensityText": null
