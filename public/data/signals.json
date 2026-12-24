@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-24T06:32:24.069Z",
+  "generatedAt": "2026-12-24T10:50:04.694Z",
   "signals": [
     {
       "schemaVersion": "1.0",
@@ -71,7 +71,7 @@
       "availability": "available",
       "observedAt": "2026-11-01T00:00:00.000Z",
       "publishedAt": null,
-      "fetchedAt": "2026-12-23T10:43:33.530Z",
+      "fetchedAt": "2026-12-24T10:50:04.694Z",
       "source": {
         "name": "INPI Argentina",
         "url": "https://datos.inpi.gob.ar/Home/Ingresos_Patentes",
