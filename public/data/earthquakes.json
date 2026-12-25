@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-24T22:46:44.357Z",
-  "sourceCheckedAt": "2026-12-24T22:46:44.357Z",
+  "generatedAt": "2026-12-25T03:00:49.842Z",
+  "sourceCheckedAt": "2026-12-25T03:00:49.842Z",
   "window": {
     "hours": 168
   },
@@ -23,42 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-0da87fd2106d0a25",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-17T20:03:16-03:00",
-      "latitude": -33.287,
-      "longitude": -67.135,
-      "magnitude": 3.1,
-      "depthKm": 203,
-      "place": null,
-      "province": "SAN LUIS",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-0f0478453e5ed7d8",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-17T20:20:02-03:00",
-      "latitude": -22.883,
-      "longitude": -66.765,
-      "magnitude": 4.2,
-      "depthKm": 219,
-      "place": null,
-      "province": "JUJUY",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-7c48a77113294ac9",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-17T20:30:00-03:00",
-      "latitude": -32.666,
-      "longitude": -66.85,
-      "magnitude": 2.5,
-      "depthKm": 29,
-      "place": null,
-      "province": "SAN LUIS",
-      "intensityText": null
-    },
     {
       "id": "inpres-2e5421a03a87771b",
       "kind": "earthquake",
