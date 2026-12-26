@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-26T16:16:53.063Z",
-  "sourceCheckedAt": "2026-12-26T16:16:53.063Z",
+  "generatedAt": "2026-12-26T20:48:29.448Z",
+  "sourceCheckedAt": "2026-12-26T20:48:29.448Z",
   "window": {
     "hours": 168
   },
@@ -23,30 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-57c6718b42f1aacf",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-19T16:18:53-03:00",
-      "latitude": -27.264,
-      "longitude": -66.56,
-      "magnitude": 2.5,
-      "depthKm": 11,
-      "place": null,
-      "province": "CATAMARCA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-e22d3059cd318b74",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-19T17:16:05-03:00",
-      "latitude": -33.279,
-      "longitude": -68.912,
-      "magnitude": 2.7,
-      "depthKm": 131,
-      "place": null,
-      "province": "MENDOZA",
-      "intensityText": null
-    },
     {
       "id": "inpres-fbcccc8b906f33dc",
       "kind": "earthquake",
