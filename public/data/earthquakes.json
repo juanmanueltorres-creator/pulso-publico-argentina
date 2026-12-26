@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-26T09:45:54.473Z",
-  "sourceCheckedAt": "2026-12-26T09:45:54.473Z",
+  "generatedAt": "2026-12-26T16:16:53.063Z",
+  "sourceCheckedAt": "2026-12-26T16:16:53.063Z",
   "window": {
     "hours": 168
   },
@@ -23,30 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-7796f8b78edbc745",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-19T11:37:51-03:00",
-      "latitude": -38.06,
-      "longitude": -68.583,
-      "magnitude": 3.5,
-      "depthKm": 5,
-      "place": null,
-      "province": "NEUQUEN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-f6f6ce7b8d261b7d",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-19T13:15:45-03:00",
-      "latitude": -25.594,
-      "longitude": -68.23,
-      "magnitude": 2.9,
-      "depthKm": 134,
-      "place": null,
-      "province": "CATAMARCA",
-      "intensityText": null
-    },
     {
       "id": "inpres-57c6718b42f1aacf",
       "kind": "earthquake",
@@ -588,13 +564,13 @@
       "intensityText": null
     },
     {
-      "id": "inpres-fd98083c2da13f8a",
+      "id": "inpres-c253267be56b4012",
       "kind": "earthquake",
       "occurredAt": "2026-12-26T03:00:28-03:00",
-      "latitude": -27.94,
-      "longitude": -66.71,
-      "magnitude": 3.2,
-      "depthKm": 178,
+      "latitude": -27.937,
+      "longitude": -66.685,
+      "magnitude": 3.3,
+      "depthKm": 180,
       "place": null,
       "province": "CATAMARCA",
       "intensityText": null
