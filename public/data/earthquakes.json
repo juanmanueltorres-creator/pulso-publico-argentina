@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-27T00:38:06.466Z",
-  "sourceCheckedAt": "2026-12-27T00:38:06.466Z",
+  "generatedAt": "2026-12-27T07:04:55.889Z",
+  "sourceCheckedAt": "2026-12-27T07:04:55.889Z",
   "window": {
     "hours": 168
   },
@@ -23,30 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-0e7cfed438bb3d64",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-19T22:19:50-03:00",
-      "latitude": -28.726,
-      "longitude": -67.19,
-      "magnitude": 2.7,
-      "depthKm": 18,
-      "place": null,
-      "province": "LA RIOJA",
-      "intensityText": "II a III -Los Molinos, La Rioja. II a III -Famatina, La Rioja"
-    },
-    {
-      "id": "inpres-e45a3f6217dce42a",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-20T00:19:28-03:00",
-      "latitude": -24.309,
-      "longitude": -67.248,
-      "magnitude": 3.5,
-      "depthKm": 188,
-      "place": null,
-      "province": "SALTA",
-      "intensityText": null
-    },
     {
       "id": "inpres-024844edc966a962",
       "kind": "earthquake",
@@ -537,6 +513,18 @@
       "depthKm": 180,
       "place": null,
       "province": "CATAMARCA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-b45ef80fec0ce444",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-27T00:04:58-03:00",
+      "latitude": -32.485,
+      "longitude": -69.653,
+      "magnitude": 2.9,
+      "depthKm": 114,
+      "place": null,
+      "province": "MENDOZA",
       "intensityText": null
     }
   ]
