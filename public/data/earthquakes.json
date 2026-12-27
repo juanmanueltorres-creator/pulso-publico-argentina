@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-26T20:48:29.448Z",
-  "sourceCheckedAt": "2026-12-26T20:48:29.448Z",
+  "generatedAt": "2026-12-27T00:38:06.466Z",
+  "sourceCheckedAt": "2026-12-27T00:38:06.466Z",
   "window": {
     "hours": 168
   },
@@ -23,18 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-fbcccc8b906f33dc",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-19T20:44:14-03:00",
-      "latitude": -33.337,
-      "longitude": -64.795,
-      "magnitude": 2.8,
-      "depthKm": 9,
-      "place": null,
-      "province": "CORDOBA",
-      "intensityText": "III -Sampacho, Córdoba. II a III -Villa Mercedes, San Luis"
-    },
     {
       "id": "inpres-0e7cfed438bb3d64",
       "kind": "earthquake",
