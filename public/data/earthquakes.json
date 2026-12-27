@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-27T07:04:55.889Z",
-  "sourceCheckedAt": "2026-12-27T07:04:55.889Z",
+  "generatedAt": "2026-12-27T14:28:36.605Z",
+  "sourceCheckedAt": "2026-12-27T14:28:36.605Z",
   "window": {
     "hours": 168
   },
@@ -525,6 +525,54 @@
       "depthKm": 114,
       "place": null,
       "province": "MENDOZA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-14a016bec0757c27",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-27T06:33:52-03:00",
+      "latitude": -38.086,
+      "longitude": -68.646,
+      "magnitude": 3.3,
+      "depthKm": 11,
+      "place": null,
+      "province": "NEUQUEN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-7ad81bd23570e1f9",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-27T09:10:55-03:00",
+      "latitude": -38.089,
+      "longitude": -68.651,
+      "magnitude": 3.1,
+      "depthKm": 10,
+      "place": null,
+      "province": "NEUQUEN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-8e8586e8d8d763a1",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-27T09:12:24-03:00",
+      "latitude": -31.409,
+      "longitude": -69.189,
+      "magnitude": 3,
+      "depthKm": 118,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-ac0ad3d822f79a24",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-27T09:53:44-03:00",
+      "latitude": -32.08,
+      "longitude": -68.43,
+      "magnitude": 3.1,
+      "depthKm": 101,
+      "place": null,
+      "province": "SAN JUAN",
       "intensityText": null
     }
   ]
