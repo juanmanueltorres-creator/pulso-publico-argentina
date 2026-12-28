@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-27T23:44:35.647Z",
-  "sourceCheckedAt": "2026-12-27T23:44:35.647Z",
+  "generatedAt": "2026-12-28T06:06:48.860Z",
+  "sourceCheckedAt": "2026-12-28T06:06:48.860Z",
   "window": {
     "hours": 168
   },
@@ -23,30 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-5e08d8e87e307064",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-20T23:45:25-03:00",
-      "latitude": -31.38,
-      "longitude": -68.29,
-      "magnitude": 2.9,
-      "depthKm": 102,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-eabc778cd4d5bfdc",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-20T23:58:43-03:00",
-      "latitude": -31.933,
-      "longitude": -64.943,
-      "magnitude": 2.6,
-      "depthKm": 18,
-      "place": null,
-      "province": "CORDOBA",
-      "intensityText": "II a III -Villa de Las Rosas, Córdoba"
-    },
     {
       "id": "inpres-399e1352aae35c24",
       "kind": "earthquake",
@@ -561,6 +537,30 @@
       "depthKm": 107,
       "place": null,
       "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-632ead101632cf21",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-27T22:47:06-03:00",
+      "latitude": -24.279,
+      "longitude": -67.204,
+      "magnitude": 3.3,
+      "depthKm": 193,
+      "place": null,
+      "province": "SALTA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-c88b0fd4c488cb5a",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-27T23:49:57-03:00",
+      "latitude": -24.235,
+      "longitude": -67.234,
+      "magnitude": 3.3,
+      "depthKm": 188,
+      "place": null,
+      "province": "SALTA",
       "intensityText": null
     }
   ]
