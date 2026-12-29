@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-29T01:01:41.526Z",
-  "sourceCheckedAt": "2026-12-29T01:01:41.526Z",
+  "generatedAt": "2026-12-29T08:14:06.242Z",
+  "sourceCheckedAt": "2026-12-29T08:14:06.242Z",
   "window": {
     "hours": 168
   },
@@ -23,54 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-09fa130cf4dc91e0",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-21T23:04:07-03:00",
-      "latitude": -29.387,
-      "longitude": -68.727,
-      "magnitude": 2.6,
-      "depthKm": 112,
-      "place": null,
-      "province": "LA RIOJA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-45bc61be41b6f2c7",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-22T00:31:06-03:00",
-      "latitude": -33.084,
-      "longitude": -68.011,
-      "magnitude": 2.6,
-      "depthKm": 6,
-      "place": null,
-      "province": "MENDOZA",
-      "intensityText": "II a III -Santa Rosa, Mendoza. II a III -San Martín, Mendoza"
-    },
-    {
-      "id": "inpres-2e092228abbf4ce2",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-22T00:52:09-03:00",
-      "latitude": -31.385,
-      "longitude": -68.429,
-      "magnitude": 2.8,
-      "depthKm": 99,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-40aa572e7cf5e59b",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-22T01:55:49-03:00",
-      "latitude": -25.072,
-      "longitude": -66.243,
-      "magnitude": 2.2,
-      "depthKm": 10,
-      "place": null,
-      "province": "SALTA",
-      "intensityText": "II a III -Cachi, Salta"
-    },
     {
       "id": "inpres-8b060cc91f88b3e0",
       "kind": "earthquake",
@@ -789,6 +741,18 @@
       "depthKm": 159,
       "place": null,
       "province": "MENDOZA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-9e4bfb1d452971d3",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-29T02:25:14-03:00",
+      "latitude": -31.81,
+      "longitude": -69.14,
+      "magnitude": 3.3,
+      "depthKm": 119,
+      "place": null,
+      "province": "SAN JUAN",
       "intensityText": null
     }
   ]
