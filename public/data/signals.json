@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-29T06:58:57.966Z",
+  "generatedAt": "2026-12-29T07:31:38.824Z",
   "signals": [
     {
       "schemaVersion": "1.0",
@@ -40,9 +40,9 @@
       "periodLabel": "2026 · afiliación institucional argentina",
       "status": "updated",
       "availability": "available",
-      "observedAt": "2026-12-28T22:50:35.592Z",
+      "observedAt": "2026-12-29T07:31:38.824Z",
       "publishedAt": null,
-      "fetchedAt": "2026-12-28T22:50:35.592Z",
+      "fetchedAt": "2026-12-29T07:31:38.824Z",
       "source": {
         "name": "OpenAlex",
         "url": "https://api.openalex.org/works?filter=institutions.country_code:AR,publication_year:2026",
