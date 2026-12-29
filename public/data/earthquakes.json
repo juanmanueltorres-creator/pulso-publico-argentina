@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-29T17:09:53.899Z",
-  "sourceCheckedAt": "2026-12-29T17:09:53.899Z",
+  "generatedAt": "2026-12-29T23:28:34.887Z",
+  "sourceCheckedAt": "2026-12-29T23:28:34.887Z",
   "window": {
     "hours": 168
   },
@@ -23,42 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-5cf86ecfec06feff",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-22T14:56:28-03:00",
-      "latitude": -31.14,
-      "longitude": -68.559,
-      "magnitude": 2.5,
-      "depthKm": 15,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-137c565112e4befa",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-22T15:14:33-03:00",
-      "latitude": -37.511,
-      "longitude": -69.377,
-      "magnitude": 2.6,
-      "depthKm": 8,
-      "place": null,
-      "province": "NEUQUEN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-ef6ed219a66b7fe1",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-22T15:40:10-03:00",
-      "latitude": -29.501,
-      "longitude": -67.628,
-      "magnitude": 2.6,
-      "depthKm": 111,
-      "place": null,
-      "province": "LA RIOJA",
-      "intensityText": null
-    },
     {
       "id": "inpres-dced7d6a96707c36",
       "kind": "earthquake",
@@ -396,6 +360,18 @@
       "intensityText": null
     },
     {
+      "id": "inpres-b4e481f2152c08d2",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-25T09:53:25-03:00",
+      "latitude": -27.656,
+      "longitude": -67.378,
+      "magnitude": 2.5,
+      "depthKm": 155,
+      "place": null,
+      "province": "CATAMARCA",
+      "intensityText": null
+    },
+    {
       "id": "inpres-3e434bfb67cb6d2e",
       "kind": "earthquake",
       "occurredAt": "2026-12-25T12:11:21-03:00",
@@ -441,6 +417,18 @@
       "depthKm": 213,
       "place": null,
       "province": "SALTA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-56c7cb161f4414dc",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-25T20:27:20-03:00",
+      "latitude": -31.639,
+      "longitude": -69.385,
+      "magnitude": 3,
+      "depthKm": 139,
+      "place": null,
+      "province": "SAN JUAN",
       "intensityText": null
     },
     {
@@ -780,6 +768,18 @@
       "intensityText": null
     },
     {
+      "id": "inpres-a662991218c2cdb3",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-29T02:14:37-03:00",
+      "latitude": -31.893,
+      "longitude": -68.117,
+      "magnitude": 2.6,
+      "depthKm": 106,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
       "id": "inpres-9d370cf4baebaba3",
       "kind": "earthquake",
       "occurredAt": "2026-12-29T02:25:13-03:00",
@@ -789,6 +789,30 @@
       "depthKm": 118,
       "place": null,
       "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-26751b173c947156",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-29T03:07:31-03:00",
+      "latitude": -22.398,
+      "longitude": -66.225,
+      "magnitude": 3.5,
+      "depthKm": 247,
+      "place": null,
+      "province": "JUJUY",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-5651866edf190f72",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-29T06:24:49-03:00",
+      "latitude": -49.94,
+      "longitude": -72.522,
+      "magnitude": 3,
+      "depthKm": 3,
+      "place": null,
+      "province": "SANTA CRUZ",
       "intensityText": null
     },
     {
@@ -811,6 +835,18 @@
       "longitude": -68.829,
       "magnitude": 2.6,
       "depthKm": 101,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-f30789c73eae5e35",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-29T15:11:10-03:00",
+      "latitude": -31.48,
+      "longitude": -68.538,
+      "magnitude": 2.8,
+      "depthKm": 104,
       "place": null,
       "province": "SAN JUAN",
       "intensityText": null
