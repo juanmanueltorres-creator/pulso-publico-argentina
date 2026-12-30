@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-30T06:04:49.565Z",
-  "sourceCheckedAt": "2026-12-30T06:04:49.565Z",
+  "generatedAt": "2026-12-30T14:10:07.682Z",
+  "sourceCheckedAt": "2026-12-30T14:10:07.682Z",
   "window": {
     "hours": 168
   },
@@ -23,30 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-eafac96fa166a4ec",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-23T07:45:21-03:00",
-      "latitude": -24.238,
-      "longitude": -67.071,
-      "magnitude": 3.2,
-      "depthKm": 193,
-      "place": null,
-      "province": "SALTA",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-a53d15019313663b",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-23T08:50:29-03:00",
-      "latitude": -31.137,
-      "longitude": -68.578,
-      "magnitude": 2.8,
-      "depthKm": 100,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
     {
       "id": "inpres-75cf610dcf6734b3",
       "kind": "earthquake",
@@ -804,16 +780,52 @@
       "intensityText": null
     },
     {
-      "id": "inpres-1180f5cc47aeb213",
+      "id": "inpres-0818da55641f4da9",
       "kind": "earthquake",
-      "occurredAt": "2026-12-29T21:47:20-03:00",
-      "latitude": -38.34,
-      "longitude": -68.85,
+      "occurredAt": "2026-12-29T19:54:53-03:00",
+      "latitude": -31.67,
+      "longitude": -69.613,
       "magnitude": 3,
-      "depthKm": 10,
+      "depthKm": 117,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-6f785c57b01a64e7",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-29T21:47:19-03:00",
+      "latitude": -38.354,
+      "longitude": -68.868,
+      "magnitude": 2.7,
+      "depthKm": 7,
       "place": null,
       "province": "NEUQUEN",
       "intensityText": null
+    },
+    {
+      "id": "inpres-372c2a7929912508",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-29T22:42:23-03:00",
+      "latitude": -31.597,
+      "longitude": -69.553,
+      "magnitude": 2.9,
+      "depthKm": 119,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-ecea9085570034c9",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-30T10:08:39-03:00",
+      "latitude": -24.049,
+      "longitude": -66.87,
+      "magnitude": 5.6,
+      "depthKm": 237,
+      "place": null,
+      "province": "SALTA",
+      "intensityText": "III -San Salvador de Jujuy. III -Ciudad de Salta. III -General Alvarado, Salta. II a III -Ciudad de San Miguel de Tucumán. II a III -Ciudad de La Rioja"
     }
   ]
 }
