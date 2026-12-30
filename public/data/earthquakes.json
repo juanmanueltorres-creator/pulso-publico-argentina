@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-30T14:10:07.682Z",
-  "sourceCheckedAt": "2026-12-30T14:10:07.682Z",
+  "generatedAt": "2026-12-30T21:15:54.079Z",
+  "sourceCheckedAt": "2026-12-30T21:15:54.079Z",
   "window": {
     "hours": 168
   },
@@ -816,6 +816,18 @@
       "intensityText": null
     },
     {
+      "id": "inpres-f08de52d6aaee67d",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-30T02:25:34-03:00",
+      "latitude": -31.349,
+      "longitude": -68.666,
+      "magnitude": 2.6,
+      "depthKm": 104,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
       "id": "inpres-ecea9085570034c9",
       "kind": "earthquake",
       "occurredAt": "2026-12-30T10:08:39-03:00",
@@ -826,6 +838,18 @@
       "place": null,
       "province": "SALTA",
       "intensityText": "III -San Salvador de Jujuy. III -Ciudad de Salta. III -General Alvarado, Salta. II a III -Ciudad de San Miguel de Tucumán. II a III -Ciudad de La Rioja"
+    },
+    {
+      "id": "inpres-186fe2c397402207",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-30T11:12:41-03:00",
+      "latitude": -24.076,
+      "longitude": -66.844,
+      "magnitude": 3.2,
+      "depthKm": 213,
+      "place": null,
+      "province": "SALTA",
+      "intensityText": null
     }
   ]
 }
