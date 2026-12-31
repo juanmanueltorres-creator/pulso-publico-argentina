@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2026-12-30T21:15:54.079Z",
-  "sourceCheckedAt": "2026-12-30T21:15:54.079Z",
+  "generatedAt": "2026-12-31T02:32:37.603Z",
+  "sourceCheckedAt": "2026-12-31T02:32:37.603Z",
   "window": {
     "hours": 168
   },
@@ -23,66 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-75cf610dcf6734b3",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-23T18:36:24-03:00",
-      "latitude": -29.666,
-      "longitude": -68.57,
-      "magnitude": 3,
-      "depthKm": 111,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-130ee705a9ace710",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-23T18:43:02-03:00",
-      "latitude": -31.215,
-      "longitude": -68.767,
-      "magnitude": 2.6,
-      "depthKm": 112,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-867a6e06015b7801",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-23T20:47:16-03:00",
-      "latitude": -31.434,
-      "longitude": -69.088,
-      "magnitude": 3.2,
-      "depthKm": 110,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-6c102f2a376aad34",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-23T21:25:42-03:00",
-      "latitude": -31.407,
-      "longitude": -70.036,
-      "magnitude": 3,
-      "depthKm": 125,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-b5d492ad861fbe5a",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-23T22:28:33-03:00",
-      "latitude": -27.726,
-      "longitude": -65.617,
-      "magnitude": 3.3,
-      "depthKm": 10,
-      "place": null,
-      "province": "TUCUMAN",
-      "intensityText": "III -La Cocha, Tucumán. III -Juan Bautista Alberdi, Tucumán. II a III -Aguilares, Tucumán. II a III -Concepción, Tucumán"
-    },
     {
       "id": "inpres-e1dca0acbc3364d3",
       "kind": "earthquake",
@@ -847,6 +787,18 @@
       "longitude": -66.844,
       "magnitude": 3.2,
       "depthKm": 213,
+      "place": null,
+      "province": "SALTA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-057db6135acc7e78",
+      "kind": "earthquake",
+      "occurredAt": "2026-12-30T18:39:23-03:00",
+      "latitude": -24.117,
+      "longitude": -66.974,
+      "magnitude": 3.2,
+      "depthKm": 210,
       "place": null,
       "province": "SALTA",
       "intensityText": null
