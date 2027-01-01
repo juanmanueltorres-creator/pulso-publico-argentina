@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-31T20:03:26.060Z",
+  "generatedAt": "2027-01-01T07:26:21.281Z",
   "signals": [
     {
       "schemaVersion": "1.0",
@@ -35,22 +35,22 @@
       "id": "openalex-argentina-works",
       "category": "science",
       "title": "Producción científica indexada",
-      "value": 40906,
+      "value": 23,
       "unit": "works",
-      "periodLabel": "2026 · afiliación institucional argentina",
+      "periodLabel": "2027 · afiliación institucional argentina",
       "status": "updated",
       "availability": "available",
-      "observedAt": "2026-12-31T20:03:26.060Z",
+      "observedAt": "2027-01-01T07:26:21.281Z",
       "publishedAt": null,
-      "fetchedAt": "2026-12-31T20:03:26.060Z",
+      "fetchedAt": "2027-01-01T07:26:21.281Z",
       "source": {
         "name": "OpenAlex",
-        "url": "https://api.openalex.org/works?filter=institutions.country_code:AR,publication_year:2026",
+        "url": "https://api.openalex.org/works?filter=institutions.country_code:AR,publication_year:2027",
         "kind": "open-index"
       },
       "method": {
         "type": "api",
-        "note": "Conteo meta.count de works con filtro institutions.country_code:AR,publication_year:2026."
+        "note": "Conteo meta.count de works con filtro institutions.country_code:AR,publication_year:2027."
       },
       "limitations": [
         "OpenAlex es un índice bibliográfico, no un censo total de la producción científica argentina.",
