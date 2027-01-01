@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2027-01-01T16:39:38.389Z",
-  "sourceCheckedAt": "2027-01-01T16:39:38.389Z",
+  "generatedAt": "2027-01-01T22:40:45.820Z",
+  "sourceCheckedAt": "2027-01-01T22:40:45.820Z",
   "window": {
     "hours": 168
   },
@@ -23,42 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-501a0e4b5e19d7c3",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-25T13:54:41-03:00",
-      "latitude": -31.761,
-      "longitude": -67.103,
-      "magnitude": 3.2,
-      "depthKm": 120,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-a90d4704f3509428",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-25T16:23:44-03:00",
-      "latitude": -23.146,
-      "longitude": -66.804,
-      "magnitude": 3.7,
-      "depthKm": 220,
-      "place": null,
-      "province": "JUJUY",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-98422197353b09db",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-25T17:28:01-03:00",
-      "latitude": -24.122,
-      "longitude": -66.901,
-      "magnitude": 3.5,
-      "depthKm": 213,
-      "place": null,
-      "province": "SALTA",
-      "intensityText": null
-    },
     {
       "id": "inpres-56c7cb161f4414dc",
       "kind": "earthquake",
@@ -768,15 +732,39 @@
       "intensityText": null
     },
     {
-      "id": "inpres-c3377fbb126045ed",
+      "id": "inpres-4e4158eccd509081",
       "kind": "earthquake",
-      "occurredAt": "2027-01-01T13:29:06-03:00",
-      "latitude": -24.07,
-      "longitude": -67.2,
-      "magnitude": 3.3,
-      "depthKm": 199,
+      "occurredAt": "2027-01-01T10:41:50-03:00",
+      "latitude": -27.919,
+      "longitude": -66.677,
+      "magnitude": 2.5,
+      "depthKm": 182,
+      "place": null,
+      "province": "CATAMARCA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-70baec0bfd4a2f82",
+      "kind": "earthquake",
+      "occurredAt": "2027-01-01T13:29:05-03:00",
+      "latitude": -24.102,
+      "longitude": -67.192,
+      "magnitude": 3.4,
+      "depthKm": 210,
       "place": null,
       "province": "SALTA",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-075d3fe1ebfbd5d3",
+      "kind": "earthquake",
+      "occurredAt": "2027-01-01T18:50:38-03:00",
+      "latitude": -32.5,
+      "longitude": -69.78,
+      "magnitude": 3.5,
+      "depthKm": 118,
+      "place": null,
+      "province": "SAN JUAN",
       "intensityText": null
     }
   ]
