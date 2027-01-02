@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2027-01-01T22:40:45.820Z",
-  "sourceCheckedAt": "2027-01-01T22:40:45.820Z",
+  "generatedAt": "2027-01-02T03:22:22.018Z",
+  "sourceCheckedAt": "2027-01-02T03:22:22.018Z",
   "window": {
     "hours": 168
   },
@@ -23,30 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-56c7cb161f4414dc",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-25T20:27:20-03:00",
-      "latitude": -31.639,
-      "longitude": -69.385,
-      "magnitude": 3,
-      "depthKm": 139,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-9a0bf5baf3a89b3b",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-25T20:45:00-03:00",
-      "latitude": -31.606,
-      "longitude": -69.457,
-      "magnitude": 3.3,
-      "depthKm": 109,
-      "place": null,
-      "province": "SAN JUAN",
-      "intensityText": null
-    },
     {
       "id": "inpres-1fc09ac359492f7a",
       "kind": "earthquake",
@@ -756,13 +732,49 @@
       "intensityText": null
     },
     {
-      "id": "inpres-075d3fe1ebfbd5d3",
+      "id": "inpres-7af1f2d58e874b4c",
       "kind": "earthquake",
-      "occurredAt": "2027-01-01T18:50:38-03:00",
-      "latitude": -32.5,
-      "longitude": -69.78,
-      "magnitude": 3.5,
-      "depthKm": 118,
+      "occurredAt": "2027-01-01T15:53:12-03:00",
+      "latitude": -30.916,
+      "longitude": -68.948,
+      "magnitude": 2.6,
+      "depthKm": 110,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-2027564622fa302b",
+      "kind": "earthquake",
+      "occurredAt": "2027-01-01T18:50:36-03:00",
+      "latitude": -32.506,
+      "longitude": -69.826,
+      "magnitude": 3.6,
+      "depthKm": 135,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-80ca0cfa576df51f",
+      "kind": "earthquake",
+      "occurredAt": "2027-01-01T19:22:34-03:00",
+      "latitude": -31.756,
+      "longitude": -69.871,
+      "magnitude": 3.1,
+      "depthKm": 104,
+      "place": null,
+      "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-4c4cc3edbdaad38e",
+      "kind": "earthquake",
+      "occurredAt": "2027-01-01T23:37:50-03:00",
+      "latitude": -31,
+      "longitude": -68.79,
+      "magnitude": 3.2,
+      "depthKm": 106,
       "place": null,
       "province": "SAN JUAN",
       "intensityText": null
