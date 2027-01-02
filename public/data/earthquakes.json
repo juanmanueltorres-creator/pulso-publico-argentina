@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "earthquake",
-  "generatedAt": "2027-01-02T03:22:22.018Z",
-  "sourceCheckedAt": "2027-01-02T03:22:22.018Z",
+  "generatedAt": "2027-01-02T11:21:14.864Z",
+  "sourceCheckedAt": "2027-01-02T11:21:14.864Z",
   "window": {
     "hours": 168
   },
@@ -23,30 +23,6 @@
     "La ventana visible cubre las últimas 168 horas respecto del último chequeo exitoso."
   ],
   "events": [
-    {
-      "id": "inpres-1fc09ac359492f7a",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-26T02:41:26-03:00",
-      "latitude": -23.04,
-      "longitude": -66.619,
-      "magnitude": 3,
-      "depthKm": 248,
-      "place": null,
-      "province": "JUJUY",
-      "intensityText": null
-    },
-    {
-      "id": "inpres-c253267be56b4012",
-      "kind": "earthquake",
-      "occurredAt": "2026-12-26T03:00:28-03:00",
-      "latitude": -27.937,
-      "longitude": -66.685,
-      "magnitude": 3.3,
-      "depthKm": 180,
-      "place": null,
-      "province": "CATAMARCA",
-      "intensityText": null
-    },
     {
       "id": "inpres-b45ef80fec0ce444",
       "kind": "earthquake",
@@ -768,15 +744,27 @@
       "intensityText": null
     },
     {
-      "id": "inpres-4c4cc3edbdaad38e",
+      "id": "inpres-bbdedb3852d673d2",
       "kind": "earthquake",
-      "occurredAt": "2027-01-01T23:37:50-03:00",
-      "latitude": -31,
-      "longitude": -68.79,
-      "magnitude": 3.2,
-      "depthKm": 106,
+      "occurredAt": "2027-01-02T01:29:56-03:00",
+      "latitude": -31.6,
+      "longitude": -68.2,
+      "magnitude": 2.8,
+      "depthKm": 61,
       "place": null,
       "province": "SAN JUAN",
+      "intensityText": null
+    },
+    {
+      "id": "inpres-abc34e646cf56e4f",
+      "kind": "earthquake",
+      "occurredAt": "2027-01-02T03:57:22-03:00",
+      "latitude": -23.98,
+      "longitude": -66.89,
+      "magnitude": 3.1,
+      "depthKm": 226,
+      "place": null,
+      "province": "JUJUY",
       "intensityText": null
     }
   ]
